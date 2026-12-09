@@ -1,0 +1,52 @@
+<p align="center">
+  <a href="https://github.com/tebjan/autobahn">
+    <img src="assets/autobahn-logo.png" alt="Autobahn logo" width="128">
+  </a>
+</p>
+
+<h1 align="center">Autobahn</h1>
+
+<h3 align="center">Autobahn makes your computer the most productive local AI workstation.</h3>
+
+<p align="center">
+  Get things done on your machine, powered by the fastest AI inference engine on Windows, macOS and Linux.
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/A2TcnRJXmQ"><img src="https://img.shields.io/badge/Join_the_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Autobahn Discord" height="40"></a>
+  &nbsp;
+  <a href="https://github.com/tebjan/autobahn/subscription"><img src="https://img.shields.io/badge/Watch_for_the_release-2E5446?style=for-the-badge&logo=github&logoColor=white" alt="Watch for the release" height="40"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-2E5446?style=flat-square&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/macOS-2E5446?style=flat-square&logo=apple&logoColor=white" alt="macOS">
+  <img src="https://img.shields.io/badge/Linux-2E5446?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+  <a href="https://github.com/tebjan/autobahn/stargazers"><img src="https://img.shields.io/github/stars/tebjan/autobahn?style=flat-square&color=2E5446" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/badge/Coming_soon-2E5446?style=flat-square" alt="Coming soon">
+</p>
+
+---
+
+## Easy, helpful and productive
+
+A complete workstation and local AI provider, tuned for your hardware and ready in minutes.
+
+## No limits
+
+<img src="assets/autobahn-no-speed-limit-sign.svg" alt="Autobahn sign: end of all speed limits" height="64">
+
+After installation, Autobahn scans your machine, picks the
+best models it can run and downloads everything optimized for your hardware. And the best thing: it gets faster every week.
+
+## Continuous optimization
+
+Autobahn began as a week of tuning GPU kernels on a laptop, until 8 coding agents ran on it in parallel with over 700 tok/s. We have
+programmed GPUs for over two decades and tune every kernel by hand.
+
+Additionally, our optimization agents work on the engine around the clock. They write new GPU kernels from our research
+and an optimization concept no one else has. Each new release improves speed, memory and accuracy.
+
+## Alpha testing
+
+Join the [Discord](https://discord.gg/A2TcnRJXmQ) to get a preview and help us to polish it for the public release. [Star](https://startrack.vercel.app/star/tebjan/autobahn) and [watch](https://github.com/tebjan/autobahn/subscription) this repository, to stay up to date.
