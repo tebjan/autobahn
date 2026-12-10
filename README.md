@@ -15,15 +15,16 @@
 <p align="center">
   <a href="https://discord.gg/A2TcnRJXmQ"><img src="https://img.shields.io/badge/Join_the_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Autobahn Discord" height="40"></a>
   &nbsp;
-  <a href="https://github.com/tebjan/autobahn/subscription"><img src="https://img.shields.io/badge/Watch_for_the_release-2E5446?style=for-the-badge&logo=github&logoColor=white" alt="Watch for the release" height="40"></a>
+  <a href="https://github.com/tebjan/autobahn/subscription"><img src="https://img.shields.io/badge/Watch_for_the_release-4A4A4E?style=for-the-badge&logo=github&logoColor=8EDBE8" alt="Watch for the release" height="40"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-2E5446?style=flat-square&logo=windows&logoColor=white" alt="Windows">
-  <img src="https://img.shields.io/badge/macOS-2E5446?style=flat-square&logo=apple&logoColor=white" alt="macOS">
-  <img src="https://img.shields.io/badge/Linux-2E5446?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-  <a href="https://github.com/tebjan/autobahn/stargazers"><img src="https://img.shields.io/github/stars/tebjan/autobahn?style=flat-square&color=2E5446" alt="GitHub stars"></a>
-  <img src="https://img.shields.io/badge/Coming_soon-2E5446?style=flat-square" alt="Coming soon">
+  <!-- Windows icon: Devicon, MIT License. See assets/devicon-LICENSE.txt. -->
+  <img src="https://img.shields.io/badge/Windows-4A4A4E?style=flat-square&logo=data:image%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNNjcuMzI4IDY3LjMzMWg2MC42NjlWMTI4SDY3LjMyOHptLTY3LjMyNSAwaDYwLjY2OVYxMjhILjAwM3pNNjcuMzI4IDBoNjAuNjY5djYwLjY2OUg2Ny4zMjh6TS4wMDMgMGg2MC42Njl2NjAuNjY5SC4wMDN6Ii8+PC9zdmc+" alt="Windows">
+  <img src="https://img.shields.io/badge/macOS-4A4A4E?style=flat-square&logo=apple&logoColor=white" alt="macOS">
+  <img src="https://img.shields.io/badge/Linux-4A4A4E?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+  <a href="https://github.com/tebjan/autobahn/stargazers"><img src="https://img.shields.io/github/stars/tebjan/autobahn?style=flat-square&color=4A4A4E&labelColor=4A4A4E" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/badge/Coming_soon-4A4A4E?style=flat-square" alt="Coming soon">
 </p>
 
 ---
