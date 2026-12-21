@@ -1,0 +1,19 @@
+# Autobahn
+
+> Autobahn makes your computer the most productive local AI workstation.
+
+Autobahn automatically selects, sets up and continuously improves local AI for everyday work on Windows, macOS and Linux.
+
+## Features and guides
+
+- [Features](https://tebjan.github.io/autobahn/features/)
+- [Local AI for everyday work](https://tebjan.github.io/autobahn/guides/)
+- [Hardware](https://tebjan.github.io/autobahn/hardware/)
+- [Models](https://tebjan.github.io/autobahn/models/)
+- [Compare AI options](https://tebjan.github.io/autobahn/compare/)
+- [Blog](https://tebjan.github.io/autobahn/blog/)
+
+## First-party evidence
+
+- [Benchmarks](https://tebjan.github.io/autobahn/benchmarks/)
+- [Method](https://tebjan.github.io/autobahn/benchmarks/method/)

@@ -8,6 +8,8 @@
 
 <h3 align="center">Autobahn makes your computer the most productive local AI workstation.</h3>
 
+<p align="center"><a href="https://tebjan.github.io/autobahn/"><strong>Visit the Autobahn website</strong></a></p>
+
 <p align="center">
   Get things done on your machine, powered by the fastest AI inference engine on Windows, macOS and Linux.
 </p>

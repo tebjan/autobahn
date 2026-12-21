@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tebjan.github.io/autobahn/sitemap.xml
