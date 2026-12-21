@@ -108,10 +108,9 @@ def render(page, intro, local_link, link):
         return chart + "</section>"
 
     features = [(f"features/{item[0]}/", item[1], item[2]) for item in FEATURES]
-    feature_preview = showcase.figure("agent", "A personal assistant in Autobahn", "feature-overview-visual")
-    feature_links = ''.join(f'<a href="/autobahn/{escape(path, quote=True)}"><h2>{escape(title)}</h2><p>{escape(desc)}</p></a>' for path, title, desc in features)
+    feature_preview = showcase.figure("devices", "Computers and a phone connected to Autobahn", "feature-overview-visual")
     page("features/", "Local AI features | Autobahn", "Personal assistance, email, calendars, recurring work, research, writing and coding with your own local AI workstation.",
-         intro("What Autobahn can do for you", "") + f'<section class="section feature-overview"><div class="question-list feature-list">{feature_links}</div>{feature_preview}</section>')
+         intro("What Autobahn can do for you", "") + (f'<section class="section feature-overview">{feature_preview}</section>' if feature_preview else "") + listing(features))
     feature_views = {
         "personal-assistant": ("agent", "A personal assistant in Autobahn"),
         "getting-work-done": ("quotes", "Comparing workshop quotes in Autobahn"),
@@ -134,7 +133,7 @@ def render(page, intro, local_link, link):
 
     featured = ARTICLES[0]
     featured_link = f'<a class="blog-feature" href="/autobahn/blog/{escape(featured[0], quote=True)}/"><div class="blog-feature-copy"><time class="blog-date" datetime="2026-12-21">December 21, 2026</time><h2>{escape(featured[1])}</h2><p>{escape(featured[3])}</p></div><img src="/autobahn/assets/{escape(featured[5], quote=True)}" alt="{escape(featured[6], quote=True)}" width="1500" height="1000"></a>'
-    other_articles = "".join(f'<a class="blog-entry" href="/autobahn/blog/{escape(item[0], quote=True)}/"><div><time class="blog-date" datetime="2026-12-21">December 21, 2026</time><h2>{escape(item[1])}</h2><p>{escape(item[3])}</p></div>' + (f'<img src="/autobahn/assets/{escape(item[5], quote=True)}" alt="{escape(item[6], quote=True)}" loading="lazy">' if item[5] else '') + '</a>' for item in ARTICLES[1:])
+    other_articles = "".join(f'<a class="blog-entry" href="/autobahn/blog/{escape(item[0], quote=True)}/"><time class="blog-date" datetime="2026-12-21">December 21, 2026</time><h2>{escape(item[1])}</h2><p>{escape(item[3])}</p></a>' for item in ARTICLES[1:])
     page("blog/", "Autobahn blog", "Read about AI across your phone and computers, continuous improvement and community benchmarks.",
          intro("Blog", "") + '<section class="blog-index">' + featured_link + '<div class="blog-more">' + other_articles + '</div><p class="blog-releases">' + link("https://github.com/tebjan/autobahn/releases", "Release notes") + '</p></section>')
     for slug, title, seo, desc, paragraphs_text, image, alt, links in ARTICLES:
