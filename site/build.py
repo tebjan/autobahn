@@ -146,7 +146,7 @@ def page(path, title, description, body, *, home=False, article=False, schema=No
   <main id="main"><div id="page-navigation">{crumb_html}{section_nav}</div><div id="page-content">{body}</div></main>
   <footer class="site-footer"><div class="footer-inner">
     <a class="brand" href="/autobahn/" aria-label="Autobahn home"><img data-theme-logo data-light="{assets}autobahn-wordmark.svg" data-dark="{assets}autobahn-wordmark-dark.svg" src="{assets}autobahn-wordmark.svg" alt="Autobahn" width="732" height="88"></a>
-    <div class="footer-links"><div class="footer-socials" aria-label="Autobahn social profiles" role="group">{link(GITHUB, 'GitHub', icon_only=True)}{link(DISCORD, 'Discord', icon_only=True)}{link(X_PROFILE, 'X', icon_only=True)}</div><a href="/autobahn/sitemap.xml">Sitemap</a></div>
+    <div class="footer-links"><nav aria-label="Footer navigation">{local_link('features/', 'Features')}{local_link('benchmarks/', 'Performance')}{local_link('guides/', 'Guides')}{local_link('blog/', 'Blog')}<a href="/autobahn/sitemap.xml">Sitemap</a></nav><div class="footer-socials" aria-label="Autobahn social profiles" role="group">{link(GITHUB, 'GitHub', icon_only=True)}{link(DISCORD, 'Discord', icon_only=True)}{link(X_PROFILE, 'X', icon_only=True)}</div></div>
   </div></footer>
 </body>
 </html>

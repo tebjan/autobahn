@@ -20,9 +20,10 @@ def figure(name, description, placement, *, eager=False):
     loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
     return (
         f'<figure class="product-visual {escape(placement, quote=True)}">'
+        f'<a href="{light_url}" class="product-visual-link" aria-label="{escape(description, quote=True)}">'
         f'<img data-theme-image data-light="{light_url}" data-dark="{dark_url}" '
         f'src="{light_url}" alt="{escape(description, quote=True)}" '
-        f'width="1280" height="800" {loading}></figure>'
+        f'width="1280" height="800" {loading}></a></figure>'
     )
 
 
