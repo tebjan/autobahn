@@ -2,7 +2,7 @@
 
 > Autobahn makes your computer the most productive local AI workstation.
 
-Autobahn is a privacy-focused local AI workstation and personal assistant that runs on your own computer. It selects, installs, and tunes the fastest AI inference engine and model for your hardware (including Strata, Basalt, Splash, and llama.cpp) and keeps optimizing your setup as better engines and models ship.
+Autobahn is a complete, privacy-focused local AI infrastructure that runs on your own computers. It selects, installs, and tunes the fastest AI inference engine and model for your hardware (including Strata, Basalt, Splash, and llama.cpp) and keeps optimizing your setup as better engines and models ship. Other programs can use it as an AI server, and your computers and phone connect to it over an encrypted private network. Assistants and workflows are built in.
 
 - Full-stack optimization: tuned from inference engine and memory budget up to the desktop app, agents, and model-adapted agent harnesses so every model runs fast and reliably on your GPU.
 - Multi-engine automatic setup: picks the fastest engine for your graphics card (for example Strata, Basalt, Splash, or llama.cpp) and updates it in-app.
@@ -41,7 +41,7 @@ Autobahn is a privacy-focused local AI workstation and personal assistant that r
 - [How to install Strata on a Mac](https://tebjan.github.io/autobahn/guides/install-strata-mac/): You can install Strata with the dmg file from its latest release. It needs an M1 chip or newer and macOS 15 or newer.
 - [How to install Basalt on Windows and Linux](https://tebjan.github.io/autobahn/guides/install-basalt-windows-linux/): This guide describes every step for NVIDIA RTX 50 cards. Autobahn can also install the best engine for your PC in one click.
 - [What is Loyal 6GB?](https://tebjan.github.io/autobahn/guides/loyal-6gb-explained/): Loyal 6GB is a language model with 27 billion parameters in a 6.16 GB file. It needs a patched version of llama.cpp.
-- [What is Autobahn?](https://tebjan.github.io/autobahn/guides/what-is-autobahn/): Autobahn is a desktop app with a personal AI assistant that runs on your own computer. It takes care of everyday work, and you decide what it may do.
+- [What is Autobahn?](https://tebjan.github.io/autobahn/guides/what-is-autobahn/): Autobahn is your own private AI infrastructure. It installs the best AI model and the fastest engine for your hardware and keeps improving them. All your computers, your phone and your other programs can use this AI over a private network. The built-in assistants draft your emails, fill in forms and work with your files.
 - [What can local AI do?](https://tebjan.github.io/autobahn/guides/what-can-local-ai-do/): Local AI can draft your emails, plan your day, fill in forms, work with your documents and run repeated tasks on a schedule. The AI model runs on your own computer.
 - [What does a personal AI assistant do?](https://tebjan.github.io/autobahn/guides/personal-assistant/): A personal AI assistant plans your day, drafts your emails and fills in your forms. It works with your files and accounts, and it remembers what you tell it.
 - [Can local AI read my documents?](https://tebjan.github.io/autobahn/guides/documents/): Yes. Local AI can sum up a report, explain a passage and find dates and amounts. Your file stays on your computer.
@@ -69,11 +69,11 @@ Autobahn is a privacy-focused local AI workstation and personal assistant that r
 - [Autobahn and an inference engine](https://tebjan.github.io/autobahn/compare/workstation-vs-engine/)
 - [Autobahn and Basalt](https://tebjan.github.io/autobahn/compare/autobahn-vs-basalt/)
 - [Local AI engines and apps](https://tebjan.github.io/autobahn/compare/local-ai-engines/): This overview shows which of eight tools support your graphics card and what each one does.
-- [Autobahn and llama.cpp](https://tebjan.github.io/autobahn/compare/autobahn-vs-llama-cpp/): Autobahn is a complete private AI infrastructure that sets itself up. llama.cpp is an engine that you set up yourself.
-- [Autobahn and Ollama](https://tebjan.github.io/autobahn/compare/autobahn-vs-ollama/): Autobahn is a complete private AI infrastructure for your computers. Ollama makes AI models available to other programs.
-- [Autobahn and LM Studio](https://tebjan.github.io/autobahn/compare/autobahn-vs-lm-studio/): Autobahn is a complete private AI infrastructure that sets itself up. LM Studio is an app for downloading and testing AI models.
-- [Autobahn and Strata](https://tebjan.github.io/autobahn/compare/autobahn-vs-strata/): Strata is an engine with its own desktop app. Autobahn is a complete private AI infrastructure that can use Strata as its engine.
-- [Autobahn and Unsloth](https://tebjan.github.io/autobahn/compare/autobahn-vs-unsloth/): Unsloth runs AI models and trains them on your own data. Autobahn is a complete private AI infrastructure for your computers.
+- [Autobahn and llama.cpp](https://tebjan.github.io/autobahn/compare/autobahn-vs-llama-cpp/): Autobahn sets up private AI for all your computers. llama.cpp is an engine that you set up yourself.
+- [Autobahn and Ollama](https://tebjan.github.io/autobahn/compare/autobahn-vs-ollama/): Autobahn sets up private AI for all your computers. Ollama makes AI models available to other programs.
+- [Autobahn and LM Studio](https://tebjan.github.io/autobahn/compare/autobahn-vs-lm-studio/): Autobahn sets up private AI for all your computers. LM Studio is an app for downloading and testing AI models.
+- [Autobahn and Strata](https://tebjan.github.io/autobahn/compare/autobahn-vs-strata/): Strata is an engine with its own desktop app. Autobahn can install Strata for you and share it with all your devices.
+- [Autobahn and Unsloth](https://tebjan.github.io/autobahn/compare/autobahn-vs-unsloth/): Unsloth runs AI models and trains them on your own data. Autobahn sets up a ready-made model for all your computers.
 - [Ollama and LM Studio](https://tebjan.github.io/autobahn/compare/ollama-vs-lm-studio/): Ollama is made for the terminal and for other programs. LM Studio is a desktop app for searching and testing models.
 - [Ollama and llama.cpp](https://tebjan.github.io/autobahn/compare/ollama-vs-llama-cpp/): Ollama is an app that uses the llama.cpp engine. It adds a model library and automatic updates.
 - [Strata and llama.cpp](https://tebjan.github.io/autobahn/compare/strata-vs-llama-cpp/): Strata runs large models on consumer graphics cards. llama.cpp supports more models and more chips.

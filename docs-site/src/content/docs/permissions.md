@@ -1,9 +1,9 @@
 ---
 title: Permissions
-description: Decide what the Autobahn assistant may do on its own and which actions need your approval.
+description: The security levels of the Autobahn assistant, the actions that need your approval and your saved permissions.
 ---
 
-You decide how much the assistant may do on its own. By default, it handles most steps in a chat without asking, and asks for your approval before sensitive ones, such as sending an email.
+By default, the assistant handles most steps in a chat without asking. It asks for your approval before sensitive ones, such as sending an email.
 
 ## Security levels
 
@@ -43,4 +43,4 @@ To see what you allowed permanently, go to **Settings** > **Tools** and open **P
 
 ## Activity
 
-The chat shows each step the assistant took, so you can check what it did.
+The chat shows each step the assistant took.

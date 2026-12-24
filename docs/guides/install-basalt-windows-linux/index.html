@@ -66,7 +66,7 @@ uv sync
 }</code></pre></div>
 <p>In this example, the context is 8,192 tokens. For longer conversations, increase the value of <code>max-context</code>.</p>
 <h2>Web console</h2>
-<p>To open the console, go to <code>http://127.0.0.1:8080</code> in your browser. It shows the status of the model, its speed and the current requests. The console also has a chat with Salty, an assistant that knows the Basalt guides and the status of your server. Salty can suggest changes to your settings, and you decide whether to save them.</p>
+<p>To open the console, go to <code>http://127.0.0.1:8080</code> in your browser. It shows the status of the model, its speed and the current requests. The console also has a chat with Salty, an assistant that knows the Basalt guides and the status of your server. Salty can also suggest changes to your settings.</p>
 <p>Other programs can connect to <code>http://127.0.0.1:8080/v1</code> with the model name <code>qwen4</code>. To stop the server, press Ctrl+C in the terminal.</p>
 <h2>Two graphics cards</h2>
 <p>Basalt can split Qwen4-35B-A3B and Mistral 5 Nano across two Blackwell cards. Two cards with 16 GB each can hold the whole model from this guide. To use both cards, start the server with this command:</p>
