@@ -11,7 +11,8 @@
   const system = window.matchMedia('(prefers-color-scheme: dark)');
   const key = 'kit-theme';
   const valid = value => ['light', 'system', 'dark'].includes(value);
-  let preference = 'system';
+  const fallback = root.dataset.defaultTheme === 'light' ? 'light' : 'system';
+  let preference = fallback;
   try {
     const saved = localStorage.getItem(key);
     if (valid(saved)) preference = saved;
@@ -26,6 +27,8 @@
     }
     document.querySelectorAll('[data-theme-logo], [data-theme-image]').forEach(image => {
       if (image.getAttribute('src') !== image.dataset[theme]) image.src = image.dataset[theme];
+      const set = image.dataset[theme + 'Set'];
+      if (set && image.getAttribute('srcset') !== set) image.srcset = set;
     });
     document.querySelectorAll('[data-theme-pref]').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.themePref === preference));
@@ -39,7 +42,7 @@
   });
   window.addEventListener('storage', event => {
     if (event.key !== key && event.key !== null) return;
-    preference = valid(event.newValue) ? event.newValue : 'system';
+    preference = valid(event.newValue) ? event.newValue : fallback;
     apply();
   });
 

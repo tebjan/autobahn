@@ -1,7 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://tebjan.github.io/autobahn/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/personal-assistant/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/getting-work-done/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/browser-and-programs/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/recurring-work/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/social-media/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/research/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/create/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/across-devices/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/features/private-ai/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/what-is-autobahn/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/what-can-local-ai-do/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/personal-assistant/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/documents/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/writing/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/learning/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/coding/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/privacy/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/cost/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/quality/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/context/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/speed/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/hardware-fit/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/setup/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/local-vs-cloud/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/workstation-vs-engine/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/autobahn-vs-basalt/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/local-ai-engines/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/autobahn-vs-llama-cpp/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/autobahn-vs-ollama/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/autobahn-vs-lm-studio/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/autobahn-vs-strata/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/autobahn-vs-unsloth/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/ollama-vs-lm-studio/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/ollama-vs-llama-cpp/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/strata-vs-llama-cpp/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/basalt-vs-strata/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/compare/splash-vs-llama-cpp/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/blog/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/blog/phone-ai/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/blog/introducing-autobahn/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/blog/continuous-improvement/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/blog/contribute-benchmarks/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/get/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/benchmarks/start/</loc></url>
   <url><loc>https://tebjan.github.io/autobahn/benchmarks/method/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/privacy/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/imprint/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/which-local-ai-engine/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/install-with-ai-agent/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/install-strata-windows/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/install-strata-linux/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/install-strata-mac/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/install-basalt-windows-linux/</loc></url>
+  <url><loc>https://tebjan.github.io/autobahn/guides/loyal-6gb-explained/</loc></url>
   <url><loc>https://tebjan.github.io/autobahn/benchmarks/</loc></url>
   <url><loc>https://tebjan.github.io/autobahn/models/</loc></url>
   <url><loc>https://tebjan.github.io/autobahn/hardware/</loc></url>
@@ -18,35 +74,4 @@
   <url><loc>https://tebjan.github.io/autobahn/benchmarks/muse-glimmer-1-5-30b-rtx-pro-6000-blackwell-server/</loc></url>
   <url><loc>https://tebjan.github.io/autobahn/benchmarks/qwen3-8-27b-rtx-5090-laptop/</loc></url>
   <url><loc>https://tebjan.github.io/autobahn/benchmarks/qwen4-35b-a3b-rtx-5090-laptop/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/personal-assistant/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/what-can-local-ai-do/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/documents/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/learning/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/coding/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/writing/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/privacy/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/cost/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/quality/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/context/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/setup/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/speed/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/guides/hardware-fit/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/get/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/features/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/features/personal-assistant/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/features/getting-work-done/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/features/recurring-work/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/features/research/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/features/create/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/features/across-devices/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/features/private-ai/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/compare/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/compare/local-vs-cloud/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/compare/workstation-vs-engine/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/blog/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/blog/phone-ai/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/blog/introducing-autobahn/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/blog/continuous-improvement/</loc></url>
-  <url><loc>https://tebjan.github.io/autobahn/blog/contribute-benchmarks/</loc></url>
 </urlset>

@@ -1,3 +1,6 @@
+# Summary for AI assistants: https://tebjan.github.io/autobahn/llms.txt
 User-agent: *
 Allow: /
+
 Sitemap: https://tebjan.github.io/autobahn/sitemap.xml
+Sitemap: https://tebjan.github.io/autobahn/docs/sitemap-index.xml

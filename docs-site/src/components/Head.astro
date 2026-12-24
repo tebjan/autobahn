@@ -1,0 +1,31 @@
+---
+// The page head: Starlight's own tags plus the ones every page of the main site carries (robots, structured data).
+// Why: search engines and the site's publication check read the docs by the same rules as the rest of the site.
+// Used by Starlight through `components.Head` in astro.config.mjs. Rule: no title or description is written here; they
+// come from the page's Markdown.
+import Default from '@astrojs/starlight/components/Head.astro';
+
+const SITE = 'https://tebjan.github.io/autobahn/';
+const { entry, id } = Astro.locals.starlightRoute;
+const { title, description } = entry.data;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+
+// The path to this page, as the main site states it on its pages; the overview is the docs entry itself.
+const trail = [
+  { name: 'Autobahn', item: SITE },
+  { name: 'Documentation', item: `${SITE}docs/` },
+  ...(id === '' || id === 'index' ? [] : [{ name: title, item: url }]),
+];
+
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebPage', name: title, description, url, inLanguage: 'en', publisher: { '@id': `${SITE}#organization` } },
+    { '@type': 'BreadcrumbList', itemListElement: trail.map((step, i) => ({ '@type': 'ListItem', position: i + 1, ...step })) },
+  ],
+};
+---
+
+<Default />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<script is:inline type="application/ld+json" set:html={JSON.stringify(graph)} />

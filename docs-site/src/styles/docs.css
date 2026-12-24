@@ -1,0 +1,115 @@
+/* The main site's stylesheet in a layer after Starlight's reset and before its components: the header and footer look as
+   on the main site, and search, page list and text keep Starlight's own layout.
+   This file only connects Starlight's variables to the site's colours and sets the documentation columns. */
+@layer starlight.base, starlight.reset, starlight.site, starlight.core, starlight.content, starlight.components, starlight.utils;
+@import url('@main-site/assets/studio.css') layer(starlight.site);
+
+:root,
+:root[data-theme='light'],
+:root[data-theme='dark'] {
+  --sl-font: 'DM Sans';
+  --sl-color-white: var(--fg);
+  --sl-color-gray-1: var(--fg);
+  --sl-color-gray-2: var(--ink);
+  --sl-color-gray-3: var(--muted);
+  --sl-color-gray-4: var(--muted);
+  --sl-color-gray-5: var(--line);
+  --sl-color-gray-6: var(--control);
+  --sl-color-gray-7: var(--control);
+  --sl-color-black: var(--bg);
+  --sl-color-bg: var(--bg);
+  --sl-color-bg-nav: var(--bg);
+  --sl-color-bg-sidebar: var(--bg);
+  --sl-color-bg-inline-code: var(--control);
+  --sl-color-accent: var(--pop);
+  --sl-color-accent-high: var(--pop);
+  --sl-color-accent-low: var(--select);
+  --sl-color-text: var(--ink);
+  --sl-color-text-accent: var(--pop);
+  --sl-color-text-invert: var(--bg);
+  --sl-color-hairline: var(--line);
+  --sl-color-hairline-light: var(--line);
+  --sl-color-hairline-shade: var(--line);
+  --sl-shadow-md: none;
+  --sl-nav-height: 0rem;
+  --sl-mobile-toc-height: 0rem;
+  --sl-content-pad-x: 0rem;
+  --sl-content-width: 48rem;
+  --sl-content-margin-inline: 0;
+  --sl-line-height: 1.62;
+}
+
+/* Page list, text */
+.docs { display: grid; grid-template-columns: 14rem minmax(0, 1fr); column-gap: clamp(32px, 5vw, 76px); align-items: start; padding: 18px 0 var(--space); }
+.docs-nav { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; scrollbar-width: thin; }
+.docs-menu { display: none; }
+.docs-tools { padding: 3px; }
+.docs-tools site-search { width: 100%; }
+.docs-tools site-search > button { width: 100%; max-width: none; min-height: 44px; border: 0; border-radius: 7px; background: var(--control); color: var(--ink); }
+.docs-pages { position: static; display: block; width: auto; height: auto; margin: 18px 0 0; padding: 0 3px; border: 0; background: none; color: inherit; overflow: visible; }
+.docs-pages :is(a, summary) { padding: 7px 10px; border-radius: 7px; font-size: 0.97rem; }
+.docs-pages :is(a, a.large) { color: var(--ink); font-size: 0.97rem; font-weight: 400; text-decoration: none; }
+.docs-pages a:hover { background: var(--control); color: var(--fg); }
+.docs-pages :is(a[aria-current='page'], a[aria-current='page']:hover) { background: var(--select); color: var(--fg); font-weight: 500; }
+.docs-pages summary .large { font-size: 0.97rem; font-weight: 600; }
+.docs-pages ul ul li { margin: 0; padding: 0; border: 0; }
+
+/* Text, headings of this page */
+.docs-columns { display: grid; grid-template-columns: minmax(0, 48rem) minmax(0, 13rem); justify-content: space-between; column-gap: 40px; align-items: start; }
+.docs-toc { position: sticky; top: 24px; }
+.docs-toc .right-sidebar-panel { padding: 0; }
+.docs-toc .sl-container { width: auto; max-width: none; }
+.docs-toc h2 { font-size: 0.94rem; letter-spacing: 0; }
+.docs-toc .right-sidebar-panel a { padding-block: 5px; font-size: 0.94rem; }
+
+.docs main { padding: 0; }
+.docs .content-panel { padding: 0; }
+.docs .content-panel + .content-panel { margin-top: 1.4rem; border: 0; }
+.docs h1 { margin: 0; font-size: clamp(2rem, 3.3vw, 3.05rem); font-weight: 500; letter-spacing: -0.04em; line-height: 1.07; }
+.sl-markdown-content { font-size: 1.06rem; }
+.sl-markdown-content :is(p, li) { max-width: 68ch; }
+.sl-markdown-content :is(h2, h3) { font-weight: 500; letter-spacing: -0.03em; }
+.sl-markdown-content h2 { font-size: clamp(1.45rem, 2vw, 1.85rem); }
+.sl-markdown-content h3 { font-size: 1.25rem; }
+.sl-markdown-content h2:not(:first-child) { margin-top: 1.7em; }
+.sl-markdown-content table { display: table; width: 100%; font-size: 1rem; }
+.sl-markdown-content :is(th, td) { overflow-wrap: anywhere; }
+.sl-markdown-content td:first-child { min-width: 8.5rem; color: var(--fg); font-weight: 500; }
+/* The main site's phone tables: each row becomes a block and repeats its column names (src/site-markup.mjs). */
+@media (max-width: 555px) {
+  .sl-markdown-content .table :is(table, tbody, tr, td) { display: block; }
+  .sl-markdown-content .table td { padding: 0; border: 0; }
+}
+.sl-markdown-content code { border-radius: 4px; }
+/* The main site draws its own points and removes every list sign; the docs use the plain ones. */
+.sl-markdown-content ul { list-style: disc; }
+.sl-markdown-content ol { list-style: decimal; }
+.sl-markdown-content :is(ul, ol) { padding-inline-start: 1.3rem; }
+.sl-markdown-content li::marker { color: var(--pop); }
+/* Commands: the box, padding and copy button come from studio.css; the docs theme adds none of its own. */
+.sl-markdown-content .code pre { margin: 0; padding: 1.05rem 6.2rem 1.05rem 1.2rem; border: 0; background: none; color: inherit; }
+.sl-markdown-content .code pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
+.sl-markdown-content .code .copy { margin: 0; color: inherit; }
+.pagination-links a { border: 0; border-radius: var(--radius); background: var(--control); box-shadow: none; }
+.pagination-links a:hover { background: var(--select); text-decoration: none; }
+.pagination-links .link-title { font-size: 1.2rem; font-weight: 500; letter-spacing: -0.02em; }
+
+@media (max-width: 1152px) {
+  .docs-columns { grid-template-columns: minmax(0, 1fr); }
+  .docs-toc { display: none; }
+}
+@media (max-width: 780px) {
+  .docs { display: block; }
+  .docs-nav { position: static; max-height: none; overflow: visible; margin-bottom: 28px; }
+  .docs-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0; }
+  .docs-menu { display: inline-flex; width: 100%; }
+  .docs-tools :is(.docs-menu, site-search > button) { height: 48px; min-height: 48px; line-height: 1.2; }
+  .docs-tools site-search > button { justify-content: center; font-size: 15px; font-weight: 600; color: var(--fg); }
+  /* The copy button sits above the command, as on the main site, so a command never breaks inside a word because of it. */
+  .sl-markdown-content .code pre { padding: 3.4rem 1.1rem 1.05rem; }
+  .docs-tools site-search > button > span { display: block; }
+  .docs-pages { position: fixed; inset: auto 0 0; display: none; margin: 0; width: 100%; max-height: 80vh; padding: 20px var(--pad) 32px; overflow-y: auto; border-radius: 14px 14px 0 0; background: var(--bg); }
+  .docs-pages:popover-open { display: block; }
+  .docs-pages::backdrop { background: #0d101280; }
+  .docs-pages a { min-height: 44px; }
+}

@@ -1,0 +1,212 @@
+<SYSTEM>This is the full developer documentation for Autobahn</SYSTEM>
+
+# Autobahn documentation
+
+> Learn what the Autobahn desktop app does for you, how it works and how you stay in control.
+
+Autobahn is a desktop app with a personal AI assistant that runs on your own computer. It drafts your emails, finds answers in your documents, looks things up on the web and takes care of work that comes back every week.
+
+## The basics
+
+1. You ask for something in a chat, in your own words.
+2. The assistant works on it with your files, a browser and the accounts you connect.
+3. You check the result and use it, or ask for changes.
+
+The AI model behind the assistant runs on your computer. You can use it as often as you like, with no fee per request.
+
+## Topics
+
+* [Getting started](./getting-started/): install Autobahn and send your first request
+* [Chats and tasks](./chats-and-tasks/): work with files, email, your calendar and the web
+* [Workflows](./workflows/): hand over work that repeats
+* [Privacy](./privacy/): your data and the internet
+* [Permissions](./permissions/): decide what the assistant may do on its own
+* [Uninstall](./uninstall/): remove Autobahn, with or without your data
+
+# Chats and tasks
+
+> Use Autobahn for documents, email, your calendar and the web, and hand over longer jobs as tasks.
+
+You work with Autobahn in a chat. Ask a question, attach a file or describe a job, and the assistant picks the tools it needs.
+
+## Files and folders
+
+Attach a document or a whole folder, and ask about it. The assistant finds dates in a contract, compares two quotes or explains a difficult report in plain words. It can also write new files for you.
+
+AI can misread a number or miss a detail. For anything important, compare the answer with the original.
+
+## Email and calendar
+
+Connect an account such as Gmail, Outlook or Google Calendar. The assistant can then sum up a long email thread, draft the reply and plan your day around your appointments. Drafts wait for you, so you can edit them before you send them.
+
+## Web and browser
+
+The assistant searches the web and compares sources. It also has its own browser next to your chat, where it can look things up and fill in forms. You can watch it work and select **Take over** at any time.
+
+## Tasks
+
+A longer job can run as a task. The assistant makes a plan and works through the steps while you do something else. You see its progress, and it asks you when it needs a decision.
+
+## Memory
+
+The assistant remembers what matters to you from one chat to the next, such as your preferences and the projects you work on. Its memory is stored on your computer.
+
+# Getting started
+
+> Install Autobahn, get an AI model that fits your computer and send your first request.
+
+To get started, you install the app, download an AI model and ask for something. Autobahn finds the right model for you.
+
+## Installation
+
+1. Download Autobahn from the [download page](https://tebjan.github.io/autobahn/get/).
+2. Open the downloaded file and follow the steps on the screen.
+
+Autobahn runs on Windows and Linux. During setup, your computer asks once for administrator rights.
+
+## Your AI model
+
+Autobahn looks at your hardware and suggests a model that runs well on it. When you agree, it downloads and sets up the model. This can take a while, because AI models are large files.
+
+You can switch to another model later on the **Models** page. Larger models usually give better answers, and smaller ones respond faster.
+
+## First request
+
+Type what you need into the chat and press Enter. For example:
+
+* “Sum up this contract and list the deadlines.”
+* “Draft a friendly reply that moves the meeting to Friday.”
+* “Compare these two offers and tell me what’s missing.”
+
+If the answer isn’t quite right, say what to change. You don’t have to start over.
+
+## Phone and other computers
+
+Your phone and your other computers can use the AI on your main computer. A light notebook then gets its answers from the strong workstation at home. To connect a device, open **Devices** in Autobahn.
+
+## Background operation
+
+Autobahn keeps running when you close the window, so workflows and your other devices still work. To quit completely, select **Exit** in the tray menu.
+
+# Permissions
+
+> Decide what the Autobahn assistant may do on its own and which actions need your approval.
+
+You decide how much the assistant may do on its own. By default, it handles most steps in a chat without asking, and asks for your approval before sensitive ones, such as sending an email.
+
+## Security levels
+
+Every chat has a security level. To change it, open the plus menu in the chat and select **Security**.
+
+| Level              | Behavior                                                           |
+| ------------------ | ------------------------------------------------------------------ |
+| **Auto** (default) | Runs most steps without asking, and asks before it sends something |
+| **Standard**       | Asks until you allow a step for the chat                           |
+| **Strict**         | Asks before every step                                             |
+
+## Actions that need approval
+
+Even at the default level, the assistant asks before it:
+
+* opens a folder that you haven’t shared with Autobahn
+* writes or changes a file
+* runs a command on your computer
+* sends an email or changes something in a connected account
+* buys, sends or deletes something in the browser
+
+It can read your connected email and calendar without asking. If you don’t approve a request, the action doesn’t run.
+
+In a task, you can select **Always allow in this chat** so that it doesn’t ask for the same kind of step again. One approval in the browser can also cover the rest of a task.
+
+Workflows are different: you approve their steps once, when you turn them on. For details, see [Workflows](../workflows/).
+
+## Safe use
+
+Autobahn recognizes risky actions by known commands and words, so it can miss one. Keep a backup of important folders before you use them in a task.
+
+**Bypass permissions** in **Settings** > **Assistant** lets tasks work with far fewer requests. It is off by default. Leave it off if you want to approve changes to your files.
+
+## Saved permissions
+
+To see what you allowed permanently, go to **Settings** > **Tools** and open **Permissions**. When you remove a permission there, Autobahn asks again the next time.
+
+## Activity
+
+The chat shows each step the assistant took, so you can check what it did.
+
+# Privacy
+
+> Autobahn stores your chats on your computer. Learn when it uses the internet and how to limit that.
+
+Autobahn stores your chats, your AI models and the assistant’s memory on your computer. When you use a model on your computer, no AI provider sees your conversation.
+
+## Internet use
+
+Autobahn connects to the internet automatically to check for updates, load its lists of AI models and keep the Support chat available. It doesn’t send usage statistics.
+
+Some features also need the internet:
+
+* **Web search** sends your search terms to a search service. It is on by default, and you can turn it off in **Settings** > **Tools**.
+* **Connected accounts**, such as Gmail, exchange data with that service.
+* **The browser** connects to the websites that the assistant opens.
+
+## Online models
+
+You can also use a model from an online provider. The provider then receives your chat, including the parts of files, emails and web pages that the assistant used in it. For private topics, use a model on your computer.
+
+## Support and problem reports
+
+When you write to Support, the Autobahn team receives your message. Details about your computer are only included if you select **Include diagnostics**. Problem reports and benchmark results are only sent when you select **Send**.
+
+# Uninstall
+
+> Remove Autobahn from Windows or Linux and choose whether to keep or delete your data.
+
+You can uninstall Autobahn at any time. Your chats, settings and models stay on your computer unless you choose to delete them.
+
+## Windows
+
+1. Open the Windows **Settings** and go to **Apps** > **Installed apps**.
+2. Find **Autobahn** and select **Uninstall**.
+3. To delete your data too, select **Delete the application data**. Deleted data can’t be restored.
+
+Windows asks for administrator rights along the way.
+
+## Linux
+
+To delete your data too, run this command before you remove the app. Deleted data can’t be restored.
+
+```sh
+~/.local/lib/autobahn/autobahn uninstall --purge
+```
+
+Then remove the app:
+
+* **Package:** remove `autobahn` with your package manager.
+* **AppImage:** if you keep your data, run the command above without `--purge`. Then delete the AppImage file.
+
+## Remaining data
+
+Models in a folder that you chose yourself can remain, and so can log files on Linux. Uninstalling also doesn’t delete anything you sent to others, such as emails and Support messages.
+
+# Workflows
+
+> Let Autobahn repeat routine work on a schedule, from a morning briefing to a weekly review.
+
+A workflow is a job that Autobahn repeats for you. You set it up once, choose when it runs, and the result is ready when you need it.
+
+## Ready-made workflows
+
+Autobahn comes with three workflows that you can use as they are or change:
+
+* **Morning briefing** sums up your new email and today’s appointments.
+* **News digest** sums up five news stories and names the sources.
+* **Weekly review** lists what got done and what is still open.
+
+## Your own workflows
+
+On the **Workflows** page, describe the routine in your own words, or put the steps together in the editor. A workflow can read from your email, calendar and other connected services, let the AI work on the content, and save or send the result.
+
+## Approval
+
+You approve the steps of a workflow once, when you turn it on. From then on it runs without asking, and that includes sending messages. Check the steps before you turn it on, and turn the workflow off when you no longer need it.

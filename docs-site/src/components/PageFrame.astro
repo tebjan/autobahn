@@ -1,0 +1,32 @@
+---
+// The page: the main site's header and footer around the page list and the text.
+// On a phone the page list is a popover behind one button, which works without JavaScript.
+import Search from 'virtual:starlight/components/Search';
+import { footer, pictureDialog } from '../shell';
+
+const { hasSidebar } = Astro.locals.starlightRoute;
+---
+
+<div class="site">
+  <slot name="header" />
+  <div class="docs">
+    {
+      hasSidebar && (
+        <nav class="docs-nav" aria-label="Documentation">
+          <div class="docs-tools">
+            <button class="btn quiet docs-menu" type="button" popovertarget="starlight__sidebar">
+              All pages
+            </button>
+            <Search />
+          </div>
+          <div popover id="starlight__sidebar" class="docs-pages">
+            <slot name="sidebar" />
+          </div>
+        </nav>
+      )
+    }
+    <div class="docs-main"><slot /></div>
+  </div>
+  <Fragment set:html={footer} />
+</div>
+<Fragment set:html={pictureDialog} />

@@ -1,0 +1,9 @@
+---
+// The text and, on wide screens, the headings of this page beside it. Starlight's own version fixes the list to the
+// window edge, which does not fit the main site's centred page.
+---
+
+<div class="docs-columns">
+  <div class="docs-text"><slot /></div>
+  {Astro.locals.starlightRoute.toc && <aside class="docs-toc"><slot name="right-sidebar" /></aside>}
+</div>
