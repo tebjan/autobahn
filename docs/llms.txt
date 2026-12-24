@@ -34,26 +34,26 @@ Autobahn is a privacy-focused local AI workstation and personal assistant that r
 
 ## Guides
 
-- [Which local AI engine fits my computer?](https://tebjan.github.io/autobahn/guides/which-local-ai-engine/): It depends on your graphics card and system. Look yours up in the table, or let Autobahn install the best engine in one click.
+- [Which local AI engine fits my computer?](https://tebjan.github.io/autobahn/guides/which-local-ai-engine/): The right engine depends on your graphics card and your operating system. The table shows the engines for each graphics card. Autobahn can also select and install the best engine for you.
 - [Install Autobahn with your AI agent](https://tebjan.github.io/autobahn/guides/install-with-ai-agent/): Paste a prompt into Claude Code, Codex or another coding agent, and it installs Autobahn for you.
-- [How to install Strata on Windows](https://tebjan.github.io/autobahn/guides/install-strata-windows/): Run the installer from Strata's latest release, or one command in PowerShell.
-- [How to install Strata on Linux](https://tebjan.github.io/autobahn/guides/install-strata-linux/): One command in the terminal, or the AppImage if you prefer a window.
-- [How to install Strata on a Mac](https://tebjan.github.io/autobahn/guides/install-strata-mac/): Open the dmg from Strata's latest release. It runs on M1 and newer with macOS 15 or newer.
-- [How to install Basalt on Windows and Linux](https://tebjan.github.io/autobahn/guides/install-basalt-windows-linux/): Every step for NVIDIA RTX 50 cards, or the best engine for your PC in one click.
-- [What is Loyal 6GB?](https://tebjan.github.io/autobahn/guides/loyal-6gb-explained/): A 27B language model in a 6.16 GB file. It needs a patched build of llama.cpp.
+- [How to install Strata on Windows](https://tebjan.github.io/autobahn/guides/install-strata-windows/): You can install Strata with the installer from its latest release or with one command in PowerShell.
+- [How to install Strata on Linux](https://tebjan.github.io/autobahn/guides/install-strata-linux/): You can install Strata with one command in the terminal or use the AppImage with the desktop app.
+- [How to install Strata on a Mac](https://tebjan.github.io/autobahn/guides/install-strata-mac/): You can install Strata with the dmg file from its latest release. It needs an M1 chip or newer and macOS 15 or newer.
+- [How to install Basalt on Windows and Linux](https://tebjan.github.io/autobahn/guides/install-basalt-windows-linux/): This guide describes every step for NVIDIA RTX 50 cards. Autobahn can also install the best engine for your PC in one click.
+- [What is Loyal 6GB?](https://tebjan.github.io/autobahn/guides/loyal-6gb-explained/): Loyal 6GB is a language model with 27 billion parameters in a 6.16 GB file. It needs a patched version of llama.cpp.
 - [What is Autobahn?](https://tebjan.github.io/autobahn/guides/what-is-autobahn/): Autobahn is a desktop app with a personal AI assistant that runs on your own computer. It takes care of everyday work, and you decide what it may do.
-- [What can local AI do?](https://tebjan.github.io/autobahn/guides/what-can-local-ai-do/): It takes the chores off your hands and gives you time back. Local AI organizes your day, drafts your replies, fills in forms and repeats your routine work on its own.
-- [What does a personal AI assistant do?](https://tebjan.github.io/autobahn/guides/personal-assistant/): It plans your day, writes your replies and fills in your forms. You decide, and it does the legwork.
-- [Can local AI read my documents?](https://tebjan.github.io/autobahn/guides/documents/): Yes. It can sum up a report, explain a passage and pull out dates and amounts while the file stays on your computer.
-- [Can local AI help me write?](https://tebjan.github.io/autobahn/guides/writing/): Yes. It turns notes into a draft, changes the tone, translates and shortens, and the text stays on your computer.
-- [Can I learn with local AI?](https://tebjan.github.io/autobahn/guides/learning/): Yes. It explains a subject at your pace, gives examples and turns your material into practice questions.
-- [Can local AI write code?](https://tebjan.github.io/autobahn/guides/coding/): Yes. A local model can explain, write and change code, and coding agents such as Claude Code and Codex can use it.
-- [Is local AI private?](https://tebjan.github.io/autobahn/guides/privacy/): Yes, as long as the model runs on your own computer. Your text is not sent to an AI service. Online services you connect still follow their own policies.
-- [What does local AI cost?](https://tebjan.github.io/autobahn/guides/cost/): There is no fee per request. You pay for the computer, its electricity and the storage for the models.
-- [How good are local AI answers?](https://tebjan.github.io/autobahn/guides/quality/): Local models handle everyday writing, summaries, explanations and code. The largest cloud models are still ahead on hard problems.
-- [Can local AI work with long documents?](https://tebjan.github.io/autobahn/guides/context/): Yes. How many pages it can read at once depends on your computer's memory, and Autobahn makes the most of what you have.
-- [How fast is local AI?](https://tebjan.github.io/autobahn/guides/speed/): On a good gaming laptop, modern AI models write faster than you can read. Most laptops with their own graphics card are fast enough for everyday work.
-- [Can my computer run local AI?](https://tebjan.github.io/autobahn/guides/hardware-fit/): Most laptops with their own graphics card run modern AI models well. If your computer is smaller, we will find something for you.
+- [What can local AI do?](https://tebjan.github.io/autobahn/guides/what-can-local-ai-do/): Local AI can draft your emails, plan your day, fill in forms, work with your documents and run repeated tasks on a schedule. The AI model runs on your own computer.
+- [What does a personal AI assistant do?](https://tebjan.github.io/autobahn/guides/personal-assistant/): A personal AI assistant plans your day, drafts your emails and fills in your forms. It works with your files and accounts, and it remembers what you tell it.
+- [Can local AI read my documents?](https://tebjan.github.io/autobahn/guides/documents/): Yes. Local AI can sum up a report, explain a passage and find dates and amounts. Your file stays on your computer.
+- [Can local AI help me write?](https://tebjan.github.io/autobahn/guides/writing/): Yes. Local AI turns notes into a draft, changes the tone of a text, and translates or shortens it. Your text stays on your computer.
+- [Can I learn with local AI?](https://tebjan.github.io/autobahn/guides/learning/): Yes. Local AI explains a subject step by step, gives examples and creates practice questions from your own material.
+- [Can local AI write code?](https://tebjan.github.io/autobahn/guides/coding/): Yes. A local AI model can explain, write and change code. Coding agents such as Claude Code, Codex and OpenCode can use it too.
+- [Is local AI private?](https://tebjan.github.io/autobahn/guides/privacy/): Yes, if the AI model runs on your own computer. Your text isn't sent to an AI provider. Online services that you connect have their own privacy policies.
+- [What does local AI cost?](https://tebjan.github.io/autobahn/guides/cost/): There is no fee per request. You pay for the computer, the electricity and the storage space for the models.
+- [How good are local AI answers?](https://tebjan.github.io/autobahn/guides/quality/): Local AI models are good at everyday writing, summaries, explanations and code. The largest cloud models are still better at very difficult problems.
+- [Can local AI work with long documents?](https://tebjan.github.io/autobahn/guides/context/): Yes. The memory of your computer determines how many pages the AI can read at one time. Autobahn sets this up for your hardware automatically.
+- [How fast is local AI?](https://tebjan.github.io/autobahn/guides/speed/): On a good gaming laptop, modern AI models write faster than you can read. Most laptops with a dedicated graphics card are fast enough for everyday work.
+- [Can my computer run local AI?](https://tebjan.github.io/autobahn/guides/hardware-fit/): Most laptops with a dedicated graphics card run modern AI models well. Autobahn also finds a suitable model for smaller computers.
 - [How does Autobahn set up AI?](https://tebjan.github.io/autobahn/guides/setup/): Autobahn installs the best engine and the best AI model for your PC in one click and keeps both up to date.
 
 ## Measurements
@@ -68,14 +68,14 @@ Autobahn is a privacy-focused local AI workstation and personal assistant that r
 - [Local AI and cloud AI](https://tebjan.github.io/autobahn/compare/local-vs-cloud/)
 - [Autobahn and an inference engine](https://tebjan.github.io/autobahn/compare/workstation-vs-engine/)
 - [Autobahn and Basalt](https://tebjan.github.io/autobahn/compare/autobahn-vs-basalt/)
-- [Local AI engines and apps](https://tebjan.github.io/autobahn/compare/local-ai-engines/): Eight tools by graphics card, system and what they do for you.
-- [Autobahn and llama.cpp](https://tebjan.github.io/autobahn/compare/autobahn-vs-llama-cpp/): The fastest engine for your chip, or the one that runs almost everywhere.
-- [Autobahn and Ollama](https://tebjan.github.io/autobahn/compare/autobahn-vs-ollama/): A ready assistant, or models for the programs you already use.
-- [Autobahn and LM Studio](https://tebjan.github.io/autobahn/compare/autobahn-vs-lm-studio/): The model picked for you, or a large choice to try yourself.
-- [Autobahn and Strata](https://tebjan.github.io/autobahn/compare/autobahn-vs-strata/): An assistant that can use Strata, or Strata with its own app.
-- [Autobahn and Unsloth](https://tebjan.github.io/autobahn/compare/autobahn-vs-unsloth/): Put a finished model to work, or train your own.
-- [Ollama and LM Studio](https://tebjan.github.io/autobahn/compare/ollama-vs-lm-studio/): One command in the terminal, or a window full of models.
-- [Ollama and llama.cpp](https://tebjan.github.io/autobahn/compare/ollama-vs-llama-cpp/): Ollama runs llama.cpp for you. Here is what it adds.
-- [Strata and llama.cpp](https://tebjan.github.io/autobahn/compare/strata-vs-llama-cpp/): A short list of large models, or almost any model on almost any chip.
-- [Basalt and Strata](https://tebjan.github.io/autobahn/compare/basalt-vs-strata/): Built for RTX 50 cards, or for many cards and Macs.
-- [Splash and llama.cpp](https://tebjan.github.io/autobahn/compare/splash-vs-llama-cpp/): Measured by Splash's makers on two Macs.
+- [Local AI engines and apps](https://tebjan.github.io/autobahn/compare/local-ai-engines/): This overview shows which of eight tools support your graphics card and what each one does.
+- [Autobahn and llama.cpp](https://tebjan.github.io/autobahn/compare/autobahn-vs-llama-cpp/): Autobahn is an AI assistant that installs the engine for you. llama.cpp is an engine that you set up yourself.
+- [Autobahn and Ollama](https://tebjan.github.io/autobahn/compare/autobahn-vs-ollama/): Autobahn is an AI assistant for your daily work. Ollama makes AI models available to other programs.
+- [Autobahn and LM Studio](https://tebjan.github.io/autobahn/compare/autobahn-vs-lm-studio/): Autobahn selects the model and helps with your daily work. LM Studio is an app for downloading and testing AI models.
+- [Autobahn and Strata](https://tebjan.github.io/autobahn/compare/autobahn-vs-strata/): Strata is an engine with its own desktop app. Autobahn can install Strata and adds a personal AI assistant.
+- [Autobahn and Unsloth](https://tebjan.github.io/autobahn/compare/autobahn-vs-unsloth/): Unsloth trains AI models on your own data. Autobahn uses AI models for your daily work.
+- [Ollama and LM Studio](https://tebjan.github.io/autobahn/compare/ollama-vs-lm-studio/): Ollama is made for the terminal and for other programs. LM Studio is a desktop app for searching and testing models.
+- [Ollama and llama.cpp](https://tebjan.github.io/autobahn/compare/ollama-vs-llama-cpp/): Ollama is an app that uses the llama.cpp engine. It adds a model library and automatic updates.
+- [Strata and llama.cpp](https://tebjan.github.io/autobahn/compare/strata-vs-llama-cpp/): Strata runs large models on consumer graphics cards. llama.cpp supports more models and more chips.
+- [Basalt and Strata](https://tebjan.github.io/autobahn/compare/basalt-vs-strata/): Basalt is built for NVIDIA RTX 50 cards. Strata also supports older NVIDIA cards, AMD, Intel and Macs.
+- [Splash and llama.cpp](https://tebjan.github.io/autobahn/compare/splash-vs-llama-cpp/): Splash is a fast engine for Macs with an M3 chip or newer. llama.cpp supports more models and older Macs.
