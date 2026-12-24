@@ -41,6 +41,8 @@ Download from the [Releases page](https://github.com/tebjan/autobahn/releases).
 | Linux (x64) | [Latest `.AppImage` / `.deb`](https://github.com/tebjan/autobahn/releases/latest) | Alpha |
 | macOS | Coming soon | |
 
+New here? Read [What is Autobahn?](https://tebjan.github.io/autobahn/guides/what-is-autobahn/) to see how the app works and what it does for you.
+
 ## Easy, helpful and productive
 
 A complete workstation and local AI provider, tuned for your hardware and ready in minutes.
