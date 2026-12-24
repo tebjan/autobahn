@@ -27,7 +27,7 @@ The AI model behind the assistant runs on your computer. You can use it as often
 
 > Use Autobahn for documents, email, your calendar and the web, and hand over longer jobs as tasks.
 
-You work with Autobahn in a chat. Ask a question, attach a file or describe a job, and the assistant picks the tools it needs.
+You work with Autobahn in a chat. Ask a question, attach a file or describe a job, and the assistant picks the tools it needs. Your personal assistant has its own chat on the **Assistants** page.
 
 ## Files and folders
 
@@ -47,9 +47,15 @@ The assistant searches the web and compares sources. It also has its own browser
 
 A longer job can run as a task. The assistant makes a plan and works through the steps while you do something else. You see its progress, and it asks you when it needs a decision.
 
+## Notices
+
+When an assistant has a question or a task fails, you find a notice under the bell. Autobahn can also email you these notices while you’re away. It sends none during your quiet hours.
+
 ## Memory
 
 The assistant remembers what matters to you from one chat to the next, such as your preferences and the projects you work on. Its memory is stored on your computer.
+
+A self-improving assistant also keeps a list of the facts it has learned about you. You can correct or remove each one.
 
 # Getting started
 
