@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/A2TcnRJXmQ"><img src="https://img.shields.io/badge/Join_the_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Autobahn Discord" height="40"></a>
+  <a href="https://github.com/tebjan/autobahn/releases/latest"><img src="https://img.shields.io/badge/Download_Autobahn-8EDBE8?style=for-the-badge&logo=github&logoColor=14110C" alt="Download Autobahn" height="40"></a>
   &nbsp;
-  <a href="https://github.com/tebjan/autobahn/subscription"><img src="https://img.shields.io/badge/Watch_for_the_release-4A4A4E?style=for-the-badge&logo=github&logoColor=8EDBE8" alt="Watch for the release" height="40"></a>
+  <a href="https://discord.gg/A2TcnRJXmQ"><img src="https://img.shields.io/badge/Join_the_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Autobahn Discord" height="40"></a>
 </p>
 
 <p align="center">
@@ -26,10 +26,20 @@
   <img src="https://img.shields.io/badge/macOS-4A4A4E?style=flat-square&logo=apple&logoColor=white" alt="macOS">
   <img src="https://img.shields.io/badge/Linux-4A4A4E?style=flat-square&logo=linux&logoColor=white" alt="Linux">
   <a href="https://github.com/tebjan/autobahn/stargazers"><img src="https://img.shields.io/github/stars/tebjan/autobahn?style=flat-square&color=4A4A4E&labelColor=4A4A4E" alt="GitHub stars"></a>
-  <img src="https://img.shields.io/badge/Coming_soon-4A4A4E?style=flat-square" alt="Coming soon">
+  <a href="https://github.com/tebjan/autobahn/releases"><img src="https://img.shields.io/github/v/release/tebjan/autobahn?style=flat-square&color=8EDBE8&labelColor=4A4A4E&label=Release" alt="Latest release"></a>
 </p>
 
 ---
+
+## Download Autobahn
+
+Download from the [Releases page](https://github.com/tebjan/autobahn/releases).
+
+| Platform | Download | Notes |
+| --- | --- | --- |
+| Windows (x64) | [Latest `.exe`](https://github.com/tebjan/autobahn/releases/latest) | Alpha |
+| Linux (x64) | [Latest `.AppImage` / `.deb`](https://github.com/tebjan/autobahn/releases/latest) | Alpha |
+| macOS | Coming soon | |
 
 ## Easy, helpful and productive
 
@@ -52,4 +62,4 @@ and an optimization concept no one else has. Each new release improves speed, me
 
 ## Alpha testing
 
-Join the [Discord](https://discord.gg/A2TcnRJXmQ) to get a preview and help us to polish it for the public release. [Star](https://startrack.vercel.app/star/tebjan/autobahn) and [watch](https://github.com/tebjan/autobahn/subscription) this repository, to stay up to date.
+Download from the [Releases page](https://github.com/tebjan/autobahn/releases). Report issues on [Discord](https://discord.gg/A2TcnRJXmQ). [Star](https://startrack.vercel.app/star/tebjan/autobahn) and [watch](https://github.com/tebjan/autobahn/subscription) this repository for updates.
