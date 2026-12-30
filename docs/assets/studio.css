@@ -70,21 +70,26 @@ code { font: 0.92em ui-monospace, 'Cascadia Mono', Consolas, monospace; }
 
 /* Header */
 .top { position: relative; z-index: 5; display: flex; align-items: center; gap: 24px; min-height: 88px; }
-.lock { --lw: 156px; display: flex; align-items: center; gap: 9px; margin-right: auto; }
+.lock { --lw: 156px; display: flex; flex: none; align-items: center; gap: 9px; margin-right: auto; }
 .lock > img { width: 30px; }
 .type { overflow: hidden; }
 .type img { width: var(--lw); max-width: none; margin-left: calc(-128 / 732 * var(--lw)); }
-.nav { display: flex; align-items: center; gap: clamp(1.1rem, 2.2vw, 2.2rem); font-size: 0.94rem; font-weight: 500; }
+.nav { display: flex; align-items: center; gap: clamp(1rem, 1.5vw, 2.2rem); font-size: 0.94rem; font-weight: 500; white-space: nowrap; }
 .nav > a:not(.btn) { padding: 10px 0; }
 .nav > a[aria-current] { color: var(--pop); }
 .nav .marked { display: flex; align-items: center; gap: 7px; }
-.nav .marked svg { width: 17px; height: 17px; }
+.nav .marked svg { flex: none; width: 17px; height: 17px; }
 .switch { display: flex; gap: 2px; padding: 3px; border-radius: 9px; background: var(--control); }
 .switch button { display: grid; place-items: center; min-width: 34px; min-height: 34px; border-radius: 6px; color: var(--ink); }
 .switch button:hover { background: var(--surface); color: var(--fg); }
 .switch button[aria-pressed='true'] { background: var(--on); color: var(--fg); }
 .switch svg { width: 17px; height: 17px; }
 #menu { display: none; }
+/* Discord stays in the top bar at every width (owner, 30 December 2026): its own mark and colour, no word, so the logo is
+   what is seen. */
+.discord { display: grid; flex: none; place-items: center; width: 42px; height: 42px; border-radius: 9px; background: #5865f2; color: #fff; }
+.discord:hover { background: #4752c4; color: #fff; }
+.discord svg { width: 26px; height: 26px; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; width: fit-content; min-height: 46px; padding: 10px 20px;
   border-radius: 7px; background: var(--ice); color: var(--coal); font-size: 15px; font-weight: 600; line-height: 1.2;
@@ -337,18 +342,19 @@ body:has(dialog[open]) { overflow: hidden; }
 #expanded[data-zoom='yes'] img { width: 1920px; max-width: none; cursor: zoom-out; }
 
 @media (max-width: 1040px) {
-  .nav { gap: 1.05rem; }
-  .top { gap: 16px; }
   .contribute { grid-template-columns: 1fr; row-gap: 1rem; }
   .contribute .btn { grid-area: auto; }
 }
-@media (max-width: 930px) {
+/* The menu folds away where its words, the logo and Discord no longer fit in one row. */
+@media (max-width: 1100px) {
   .top { min-height: 72px; gap: 8px; }
-  #menu { display: grid; place-items: center; width: 44px; height: 44px; }
+  #menu { display: grid; flex: none; place-items: center; width: 44px; height: 44px; }
   #menu svg { width: 23px; height: 23px; }
   .nav { display: none; position: absolute; top: calc(100% + 4px); right: 0; width: min(22rem, 100%); padding: 12px 20px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--raised); font-size: 1.05rem; }
   .nav.open { display: grid; gap: 2px; }
   .nav .btn { width: 100%; min-height: 46px; margin-top: 10px; }
+}
+@media (max-width: 930px) {
   .showcase { grid-template-columns: 1fr; padding: 0 clamp(14px, 4vw, 40px); }
   .showcase .choices, .gallery .choices { margin-top: 26px; }
   .gallery { grid-template-columns: 1fr; }
@@ -385,9 +391,13 @@ body:has(dialog[open]) { overflow: hidden; }
   .evidence-directory a { grid-template-columns: 1fr; }
 }
 @media (max-width: 555px) {
-  .lock { --lw: 122px; gap: 6px; }
+  .top { gap: 6px; }
+  .lock { --lw: 100px; gap: 4px; }
   .lock > img { width: 24px; }
-  .switch button { min-width: 32px; }
+  .discord { width: 38px; height: 38px; }
+  .discord svg { width: 24px; height: 24px; }
+  #menu { width: 40px; }
+  .switch button { min-width: 28px; }
   .network-visual { gap: 74px; }
   .lines { height: 58px; }
   .network-visual li { font-size: 0.8rem; }
@@ -404,8 +414,11 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 350px) {
   :root { --pad: 14px; }
-  .lock { --lw: 104px; }
-  .switch button { min-width: 28px; }
+  .top { gap: 4px; }
+  .lock { --lw: 82px; }
+  .discord { width: 34px; height: 34px; }
+  #menu { width: 36px; }
+  .switch button { min-width: 26px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto; }
