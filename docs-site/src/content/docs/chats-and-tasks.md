@@ -3,25 +3,27 @@ title: Chats and tasks
 description: Use Autobahn for documents, email, your calendar and the web, and hand over longer jobs as tasks.
 ---
 
-You work with Autobahn in a chat. Ask a question, attach a file or describe a job, and the assistant picks the tools it needs. Your personal assistant has its own chat on the **Assistants** page.
+You work with Autobahn in a chat. Ask a question, attach a file or describe a job, and the assistant picks the tools it needs. Your personal assistant has its own chat on the [Assistants](../assistants/) page.
 
 ## Files and folders
 
-Attach a document or a whole folder, and ask about it. The assistant finds dates in a contract, compares two quotes or explains a difficult report in plain words. It can also write new files for you.
+Attach a document or choose **Folder** in the plus menu. Try “Compare these two quotes and list the price differences.” Check important numbers against the originals.
 
-AI can misread a number or miss a detail. For anything important, compare the answer with the original.
+To link a folder to a project, open **More** beside the project and select **Link folder…**. To choose another folder later, select **Change folder…**. **Unlink folder** removes the link and leaves your files in place.
 
 ## Email and calendar
 
 Connect an account such as Gmail, Outlook or Google Calendar. The assistant can then sum up a long email thread, draft the reply and plan your day around your appointments. Drafts wait for you, so you can edit them before you send them.
 
-## Web and browser
+## Websites and apps
 
-The assistant searches the web and compares sources. It also has its own browser next to your chat, where it can look things up and fill in forms. You can watch it work and select **Take over** at any time.
+The assistant can search the web and compare sources. For forms or signed-in sites, see [Browser use](../browser-use/). For work in a desktop app, see [Computer use](../computer-use/).
+
+You can also ask for an [interactive page](../interactive-pages/) in the answer, such as a chart with a slider.
 
 ## Tasks
 
-A longer job can run as a task. The assistant makes a plan and works through the steps while you do something else. You see its progress, and it asks you when it needs a decision.
+For a longer job, type your request and choose **Task** in the plus menu. The assistant shows its progress and asks when it needs a [decision](../permissions/).
 
 ## Notices
 
@@ -29,6 +31,6 @@ When an assistant has a question or a task fails, you find a notice under the be
 
 ## Memory
 
-The assistant remembers what matters to you from one chat to the next, such as your preferences and the projects you work on. Its memory is stored on your computer.
+Autobahn stores the assistant's memory on your computer. You can correct or remove facts about your preferences and projects under [Memory and tools](../assistants/#memory-and-tools).
 
-A self-improving assistant also keeps a list of the facts it has learned about you. You can correct or remove each one.
+To look up a decision or pick up an earlier conversation, open [Personal overview](../personal-organization/).

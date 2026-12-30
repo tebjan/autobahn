@@ -2,7 +2,7 @@
 
 # Autobahn documentation
 
-> How to install Autobahn, work with chats, tasks and workflows, and use your private AI on all your computers and your phone.
+> Install Autobahn, set up an assistant and work with files, websites and interactive pages in a chat.
 
 Autobahn is your own private AI infrastructure. It installs the best AI model and the fastest engine for your hardware and keeps improving them. All your computers, your phone and your other programs can use this AI over a private network. The built-in assistants draft your emails, fill in forms and work with your files.
 
@@ -14,38 +14,164 @@ Autobahn is your own private AI infrastructure. It installs the best AI model an
 
 The AI model behind the assistant runs on your computer. You can use it as often as you like, with no fee per request.
 
-## Topics
+For installation and your first request, see [Getting started](./getting-started/).
 
-* [Getting started](./getting-started/): install Autobahn and send your first request
-* [Chats and tasks](./chats-and-tasks/): work with files, email, your calendar and the web
-* [Workflows](./workflows/): hand over work that repeats
-* [Privacy](./privacy/): your data and the internet
-* [Permissions](./permissions/): security levels and actions that need your approval
-* [Uninstall](./uninstall/): remove Autobahn, with or without your data
+## Daily work
+
+* [Chats and tasks](./chats-and-tasks/) cover files, email and your calendar.
+* [Assistants](./assistants/) can follow the same instructions in each new chat.
+* [Personal overview](./personal-organization/) helps you find earlier decisions and open work.
+* [Workflows](./workflows/) run routine jobs on a schedule.
+
+## Tools
+
+* [Browser use](./browser-use/) lets the assistant fill in a form or work in a tab you lend it.
+* [Computer use](./computer-use/) lets the assistant work in your desktop apps.
+* [Interactive pages](./interactive-pages/) put calculators, charts and 3D scenes in your chat.
+* [Reusable pages](./reusable-pages/) let you compare versions and return to a page later.
+
+## Manage Autobahn
+
+* [Permissions](./permissions/) determine which steps need your approval.
+* [Privacy](./privacy/) explains what Autobahn stores and sends.
+* [Benchmarks](./benchmarks/) measure how fast models answer on your computer.
+* [Support and reports](./support/) shows how to reach the team from the app.
+* [Uninstall](./uninstall/) explains how to remove Autobahn and what happens to your data.
+
+# Assistants
+
+> Start a chat with a built-in assistant or make your own assistant for a job you do often.
+
+An assistant can follow the same instructions each time you start a chat. For example, a writing assistant can turn your notes into a short email in your usual style.
+
+## Built-in assistants
+
+On **Assistants**, select **Chat** beside **Personal** to plan your week or work through a task. For help with Autobahn itself, select **Chat** beside **Assistant**. Try “Show me where to add a device.”
+
+![The Assistants tab shows Chat beside each name and New above the list.](/docs/illustrations/assistants-light.png)
+
+## Your own assistant
+
+1. Open **Assistants**. If the **New assistant** form isn’t open, select **New**.
+2. In **Prompt**, describe the job. Try “Turn meeting notes into a follow-up email. Put each person’s next step beside their name.”
+3. In **Name**, enter “Meeting follow-up”.
+4. Select **Create**. Autobahn opens a chat with your new assistant.
+5. Paste some meeting notes and ask for a draft.
+
+To use this assistant again, select **Chat** beside its name. For every new chat, select **Use for new chats**.
+
+## Memory and tools
+
+On **Assistants**, select the name of an assistant you created. Under **Memory**, use **Add a fact** for a preference such as “I sign emails with my first name.” You can edit or delete individual facts.
+
+Under **Skills and tools**, choose what the assistant can use. [Permissions](../permissions/) determine which actions still need your approval.
+
+## Recovery
+
+If an assistant stops responding, open **Settings** > **Assistant**. Under **Assistants**, find the affected role, such as **Personal** or **Coding**. Select **Restart** or **Previous version** if Autobahn offers it beside the role.
+
+If the problem continues, [contact Support](../support/).
+
+# Benchmarks
+
+> Measure how fast your computer answers with different AI models and choose whether to send the results to Autobahn.
+
+A benchmark measures how fast an AI model answers on your computer. You can compare installed models or see how speed changes when several requests arrive at once.
+
+## Run a benchmark
+
+1. In **Devices**, open **Benchmark** for your computer.
+2. Under **Models**, select the installed models you want to compare.
+3. Select **Quick** for one request at a time, or **Start** for the full benchmark. Both buttons start the measurement immediately.
+
+Autobahn loads each model and shows progress as it measures speed. If a benchmark is already running, the next one waits.
+
+![An example with one model selected and the Quick and Start buttons above the list.](/docs/illustrations/benchmarks-light.png)
+
+The speed shown beside the selected model is an example.
+
+## Results
+
+The chart shows tokens per second. A token is a short piece of text. A higher number means the model writes faster. To judge accuracy, check the answers themselves.
+
+Compare results for the same input length and number of requests. A row marked “×2” gives the combined speed of two requests running together.
+
+## Sharing
+
+Quick results stay on your computer. You can contribute a full result to help the Autobahn team compare models on similar computers.
+
+The result includes speed, hardware, system details, model, engine, settings and app version. It excludes chats, personal names and the contents of your files.
+
+Opening **Share** to preview the picture sends nothing. Autobahn tries to send the result to the team when you select **Send** or copy, save or share the picture.
+
+You can still copy or save the picture offline. Sharing can succeed even if delivery to the team fails. Look for **Received** to confirm delivery.
+
+![Quick results stay local. For a full result, Autobahn tries to send it when you choose Send or use a sharing option. Received confirms delivery.](/docs/illustrations/benchmark-sharing-light.png)
+
+# Browser use
+
+> Work with the assistant in a browser, sign in yourself or lend the assistant an open tab.
+
+The assistant can compare train tickets or fill in a form in a browser beside your chat. You can also give it access to an open tab.
+
+## Shared browser
+
+1. Open **Browser**. If you see **Browser download**, select **Install** and wait for the download to finish.
+2. In a chat, ask “Find two trains from Berlin to Hamburg tomorrow morning. Show me the fares before booking.”
+3. If Autobahn pauses for sign-in, enter your details in the browser. Keep passwords out of the chat.
+4. After signing in, select **Done** to let the assistant continue.
+
+To fill in part of a form yourself, select **Take over**. When you’re finished, select **Hand back**.
+
+The assistant can keep working when you close the Autobahn window. **Stop** ends the shared browser session but keeps your sign-ins. To sign out, use the site’s own menu first.
+
+![Choose Done after signing in or Hand back after taking over. The assistant continues in either case.](/docs/illustrations/browser-handoff-light.png)
+
+## Tabs in Autobahn
+
+1. In **Browser**, open the page you want the assistant to use.
+2. In the chat, ask it to work in that tab.
+3. When the request appears in the tab, check the page and select **Allow**. To end access, select **Take over**.
+
+![A new browser tab beside Chat with a field for a search or web address.](/docs/illustrations/browser-use-light.png)
+
+## Browser extension
+
+If the Autobahn extension is already connected, you can lend a tab from your browser. The assistant can use your sign-ins and open more tabs. It keeps access to the tab when you visit another site in it.
+
+1. On the tab you want to lend, select **Lend this tab to Autobahn** in the browser toolbar.
+2. In the chat, ask “Read the return policy in the tab I lent you. Can I return an opened box?”
+3. In the toolbar, select **Take this tab back**. Check any other tabs you lent or the assistant opened.
+
+In Firefox, Autobahn can read long pages in sections, even in tabs without a title. If you take the tab back and lend it again, Autobahn can’t resume where it left off.
+
+For approval before a purchase, see [Permissions](../permissions/).
 
 # Chats and tasks
 
 > Use Autobahn for documents, email, your calendar and the web, and hand over longer jobs as tasks.
 
-You work with Autobahn in a chat. Ask a question, attach a file or describe a job, and the assistant picks the tools it needs. Your personal assistant has its own chat on the **Assistants** page.
+You work with Autobahn in a chat. Ask a question, attach a file or describe a job, and the assistant picks the tools it needs. Your personal assistant has its own chat on the [Assistants](../assistants/) page.
 
 ## Files and folders
 
-Attach a document or a whole folder, and ask about it. The assistant finds dates in a contract, compares two quotes or explains a difficult report in plain words. It can also write new files for you.
+Attach a document or choose **Folder** in the plus menu. Try “Compare these two quotes and list the price differences.” Check important numbers against the originals.
 
-AI can misread a number or miss a detail. For anything important, compare the answer with the original.
+To link a folder to a project, open **More** beside the project and select **Link folder…**. To choose another folder later, select **Change folder…**. **Unlink folder** removes the link and leaves your files in place.
 
 ## Email and calendar
 
 Connect an account such as Gmail, Outlook or Google Calendar. The assistant can then sum up a long email thread, draft the reply and plan your day around your appointments. Drafts wait for you, so you can edit them before you send them.
 
-## Web and browser
+## Websites and apps
 
-The assistant searches the web and compares sources. It also has its own browser next to your chat, where it can look things up and fill in forms. You can watch it work and select **Take over** at any time.
+The assistant can search the web and compare sources. For forms or signed-in sites, see [Browser use](../browser-use/). For work in a desktop app, see [Computer use](../computer-use/).
+
+You can also ask for an [interactive page](../interactive-pages/) in the answer, such as a chart with a slider.
 
 ## Tasks
 
-A longer job can run as a task. The assistant makes a plan and works through the steps while you do something else. You see its progress, and it asks you when it needs a decision.
+For a longer job, type your request and choose **Task** in the plus menu. The assistant shows its progress and asks when it needs a [decision](../permissions/).
 
 ## Notices
 
@@ -53,9 +179,39 @@ When an assistant has a question or a task fails, you find a notice under the be
 
 ## Memory
 
-The assistant remembers what matters to you from one chat to the next, such as your preferences and the projects you work on. Its memory is stored on your computer.
+Autobahn stores the assistant’s memory on your computer. You can correct or remove facts about your preferences and projects under [Memory and tools](../assistants/#memory-and-tools).
 
-A self-improving assistant also keeps a list of the facts it has learned about you. You can correct or remove each one.
+To look up a decision or pick up an earlier conversation, open [Personal overview](../personal-organization/).
+
+# Computer use
+
+> Ask the assistant to work in a desktop app, check a proposed action and stop it from using your computer.
+
+The assistant can read a window, click a button and type in a program you already use. For example, it can enter notes in a text editor while you follow along in the chat.
+
+## Desktop apps
+
+In a chat or task, the assistant can use programs without asking for access to each one. Close private documents before you start.
+
+1. In **Settings** > **Plugins**, find **Computer**. If you see **Turn on**, select it and wait for **Ready**.
+2. Open a blank document in your text editor.
+3. In the chat, name the program and describe the result. Try “In Notepad, type a packing list for a weekend trip. Leave the document open.”
+4. Check the program name in the chat while the assistant works.
+5. Review the list in the editor before you save it.
+
+The assistant can ask you to approve a particular click, such as one that sends a message. Check the window and the proposed action before you agree. See [Permissions](../permissions/) for the choices.
+
+If you see **Waits until you pause**, stop typing and moving the mouse for a moment.
+
+## Stop and resume
+
+If the assistant starts working in the wrong window, select **Stop** beside the program name in the chat. This stops all assistants from using desktop apps. It doesn’t undo changes they already made.
+
+Check the app and correct any mistakes. Select **Continue** to let assistants use programs again.
+
+![Stop pauses desktop access for all assistants. Continue restores it.](/docs/illustrations/computer-use-light.png)
+
+For a website or a sign-in, see [Browser use](../browser-use/).
 
 # Getting started
 
@@ -94,51 +250,104 @@ Your phone and your other computers can use the AI on your main computer. A ligh
 
 Autobahn keeps running when you close the window, so workflows and your other devices still work. To quit completely, select **Exit** in the tray menu.
 
+# Interactive pages
+
+> Ask for a working calculator, chart or 3D scene in a chat and change it as you try it.
+
+The assistant can put an interactive HTML page in its answer. For example, you can try different shelf sizes and see how many books will fit.
+
+An interactive page can contact websites and send messages in your name in the chat. Keep passwords and private account details out of the page.
+
+## A calculator
+
+1. In a chat, ask “Make an interactive page with sliders for shelf width and book thickness. Show how many books fit on one shelf.”
+2. Move a slider in the answer. Check the units and see how the count changes.
+3. To change the same page, ask “Add a field for the number of shelves and show the total.”
+
+While the assistant writes the page, you may see **Code**. When it’s ready, select **Page** to try it. If you only get instructions, ask for a working page in the chat.
+
+![Ask for a shelf calculator, try a wider shelf and ask for more shelves. Try the updated calculator in the same chat.](/docs/illustrations/interactive-pages-light.png)
+
+## 3D canvas
+
+1. Ask “Show a bookcase on a 3D canvas. Let me drag to turn it and use the mouse wheel to zoom.”
+2. Drag the bookcase to see it from the side. Use the mouse wheel to zoom in.
+3. Ask for a change, such as “Make the bottom shelf twice as tall as the others.”
+
+![In the bookcase example, drag to see the side or use the mouse wheel to zoom in.](/docs/illustrations/three-dimensional-view-light.png)
+
+To keep a page open while you work or compare changes, see [Reusable pages](../reusable-pages/).
+
 # Permissions
 
-> The security levels of the Autobahn assistant, the actions that need your approval and your saved permissions.
+> Check which actions need your approval, change permissions for a chat or task and review what an assistant did.
 
-By default, the assistant handles most steps in a chat without asking. It asks for your approval before sensitive ones, such as sending an email.
+By default, the assistant can use tools, the shared browser and desktop apps in a chat without asking first. It asks before it changes a file or runs a command.
 
-## Security levels
+## Approval requests
 
-Every chat has a security level. To change it, open the plus menu in the chat and select **Security**.
+Check the proposed action and its destination. For example, before sending an email, check the recipient and the draft.
 
-| Level              | Behavior                                                           |
-| ------------------ | ------------------------------------------------------------------ |
-| **Auto** (default) | Runs most steps without asking, and asks before it sends something |
-| **Standard**       | Asks until you allow a step for the chat                           |
-| **Strict**         | Asks before every step                                             |
+* **Allow** approves this step once.
+* **Don’t allow** refuses the step.
+* **Always allow in this chat**, when available, covers similar requests in this conversation.
 
-## Actions that need approval
+## Bypass permissions
 
-Even at the default level, the assistant asks before it:
+With **Bypass permissions** on, the assistant can change files and run commands without asking. Leave it off if you want to review those steps. Keep a backup of important files.
 
-* opens a folder that you haven’t shared with Autobahn
-* writes or changes a file
-* runs a command on your computer
-* sends an email or changes something in a connected account
-* buys, sends or deletes something in the browser
+For one saved chat, open the plus menu and select **Bypass permissions**. To change the default, go to **Settings** > **Assistant**. Your administrator can restrict this setting.
 
-It can read your connected email and calendar without asking. If you don’t approve a request, the action doesn’t run.
+The switch alone doesn’t approve sending, deleting, publishing, installing or paying. An assistant can misjudge what a button does. Watch it work in the [browser](../browser-use/) or a [desktop app](../computer-use/) if a mistake would be costly.
 
-In a task, you can select **Always allow in this chat** so that it doesn’t ask for the same kind of step again. One approval in the browser can also cover the rest of a task.
+## Task permissions
 
-Workflows are different: you approve their steps once, when you turn them on. For details, see [Workflows](../workflows/).
+On a task, **Allowed without asking** lists the actions you can approve for the whole task. For example, **Allow sending in this task** lets the assistant send again without asking. To withdraw that permission, turn off **Send** on the task.
 
-## Safe use
-
-Autobahn recognizes risky actions by known commands and words, so it can miss one. Keep a backup of important folders before you use them in a task.
-
-**Bypass permissions** in **Settings** > **Assistant** lets tasks work with far fewer requests. It is off by default. Leave it off if you want to approve changes to your files.
+For [Workflows](../workflows/), you approve the steps when you turn the workflow on. Later runs can send messages without asking again.
 
 ## Saved permissions
 
-To see what you allowed permanently, go to **Settings** > **Tools** and open **Permissions**. When you remove a permission there, Autobahn asks again the next time.
+To remove a saved permission, go to **Settings** > **Tools**. Under **Permissions**, select **Remove** beside the entry.
 
 ## Activity
 
-The chat shows each step the assistant took.
+Under **Settings** > **Done in my name**, you can review what assistants and workflows sent, deleted, published, installed or paid for. Where available, each entry shows the recipient and who allowed the action. Select an entry to open its chat or task.
+
+# Personal overview
+
+> Find an earlier decision, organize open work by topic and return to the conversation behind it.
+
+**Overview** brings together work from your chats. You can find a decision you made last week or see which replies you’re waiting for.
+
+## Find a conversation
+
+1. Beside the chat message field, select **Overview**.
+2. Search by topic or enter a question, such as “What did I promise about the workshop recordings?” You can also browse **Areas**.
+3. Open an entry. Check **Why** and the original text to see what the assistant picked up. A question can look like a commitment.
+4. Select **Chat** to return to the conversation.
+
+If the connection drops, **Overview** clears the results. If you see **Overview unavailable** after you reconnect, select **Try again**. Autobahn stops the search if it can’t verify that the chats belong to you.
+
+## Organize your work
+
+1. In **Overview**, open an entry you want to change.
+2. Under **Area**, choose a topic or enter a new one, such as “Summer workshop”.
+3. Under **Stage**, choose the current state, such as **Waiting** or **Done**.
+4. In **Step**, enter what to do next, such as “Check whether the venue has a projector.”
+5. To return to it later, choose a date and time under **Reminder** and select **Set**.
+
+To remove an entry from view, select **Hide**. To bring it back, open **Hidden**, choose the entry and select **Restore**.
+
+## Quotes from chats
+
+In a chat, ask the assistant to quote what you promised about the workshop recordings.
+
+Opening **Overview** yourself doesn’t send its contents to the assistant. When the assistant asks for excerpts, check the topic and which computer will receive them. **Allow** covers up to four excerpts for that request. To decline, select **Don’t allow**.
+
+If your message covered several topics, the assistant can quote just the promise you asked about.
+
+For details about online models, see [Privacy](../privacy/).
 
 # Privacy
 
@@ -154,15 +363,83 @@ Some features also need the internet:
 
 * **Web search** sends your search terms to a search service. It is on by default, and you can turn it off in **Settings** > **Tools**.
 * **Connected accounts**, such as Gmail, exchange data with that service.
-* **The browser** connects to the websites that the assistant opens.
+* **The browser** connects to the websites that the assistant opens. When you [lend a tab](../browser-use/), the assistant can use your sign-ins.
+* **[Interactive pages](../interactive-pages/)** in a chat can connect to websites and send messages in your name in that chat.
 
 ## Online models
 
 You can also use a model from an online provider. The provider then receives your chat, including the parts of files, emails and web pages that the assistant used in it. For private topics, use a model on your computer.
 
-## Support and problem reports
+## Earlier chats
 
-When you write to Support, the Autobahn team receives your message. Details about your computer are only included if you select **Include diagnostics**. Problem reports and benchmark results are only sent when you select **Send**.
+When you ask about earlier chats, [Personal overview](../personal-organization/) can provide excerpts. Before you approve the request, check which computer will receive them.
+
+## Support and reports
+
+The Autobahn team receives the messages and files you send to [Support](../support/). **Include diagnostics** attaches system information and logs to your next message. A problem report includes technical details that you can review before you send it.
+
+## Benchmarks
+
+Opening **Share** to preview a [benchmark result](../benchmarks/) sends nothing. If you select **Send** or copy, save or share the picture, Autobahn tries to send the result to the team. You can save the picture even if delivery fails. **Received** confirms that the team got the result.
+
+# Reusable pages
+
+> Keep an interactive page beside the chat, compare versions and open it again later.
+
+You can keep a calculator or other [interactive page](../interactive-pages/) beside your chat while you ask for changes. Autobahn keeps the page and its versions with the conversation.
+
+## Open beside
+
+1. In the answer, select **Open beside** on the page you want to keep in view.
+2. In the chat, describe a change. For a shelf calculator, try “Let me enter the width of each shelf separately.”
+3. Try the new controls in the tab beside the chat. If you have several pages, select one by its title.
+
+The page runs in one place at a time. While it’s open beside the chat, its entry in the answer takes you back to that tab.
+
+## Compare versions
+
+1. On the page, select **Earlier version** to see how it worked before the change.
+2. Select **Later version** to move forward again.
+
+Looking at an earlier version leaves the newer one intact. To keep both designs, ask the assistant to make a separate page.
+
+![Later version shows the calculator for several shelves. Earlier version returns to the one-shelf calculator.](/docs/illustrations/reusable-pages-light.png)
+
+## Open again
+
+Return to the same conversation and use **Open beside** again. The saved version contains the page the assistant made. Values you enter in a form can reset when the page reopens.
+
+Deleting an answer removes the versions it contains. To keep the HTML separately, select **Copy** above the page and paste the code into a text editor. This copies the code, so keep a separate record of any values you entered.
+
+# Support and reports
+
+> Ask the Autobahn team for help, send a problem report and review the information it includes.
+
+You can write to the Autobahn team directly in the app. If something goes wrong on a particular screen, use **Report** there to include details about the problem.
+
+## Contact Support
+
+1. In the lower right, open **Help and messages**.
+2. On **Home**, select **Send us a message**.
+3. Describe what you tried and what happened. Leave out passwords and private account details.
+4. If you want to attach system information and recent logs, select **Include diagnostics**.
+5. Select **Send**.
+
+Replies arrive under **Messages**. If you’re offline, Autobahn keeps the message on your computer and sends it when the connection returns.
+
+![A Support conversation with Add a file and Include diagnostics below the message field.](/docs/illustrations/support-light.png)
+
+## Report a problem
+
+A report includes technical details even if you leave the description blank.
+
+1. On the affected screen, select **Report** in the title bar.
+2. Under **Type**, choose the closest match, such as **Bug** or **Freeze**.
+3. In **Description**, add the steps that led to the problem. For example, “I chose a folder and the window stopped responding.”
+4. Under **Submitted Info**, select **View**. Check the computer details and **Recent log**. To inspect the recorded screen information, select **View snapshot**.
+5. Select **Send** to add the report to your Support chat, or **Cancel** to leave without sending it.
+
+If you see **Report saved**, the report is on your computer. **Report sent** confirms that Autobahn sent it.
 
 # Uninstall
 

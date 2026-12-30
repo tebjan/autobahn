@@ -1,0 +1,6 @@
+flowchart LR
+    A("Quick") --> B("Stays on<br/>your computer")
+    C("Copy or save<br/>the picture") --> D("Works offline")
+    C --> E("Autobahn tries to<br/>send the result")
+    F("Select Send or<br/>share the picture") --> E
+    E -->|"If delivered"| G("Received")

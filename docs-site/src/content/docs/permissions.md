@@ -1,46 +1,36 @@
 ---
 title: Permissions
-description: The security levels of the Autobahn assistant, the actions that need your approval and your saved permissions.
+description: Check which actions need your approval, change permissions for a chat or task and review what an assistant did.
 ---
 
-By default, the assistant handles most steps in a chat without asking. It asks for your approval before sensitive ones, such as sending an email.
+By default, the assistant can use tools, the shared browser and desktop apps in a chat without asking first. It asks before it changes a file or runs a command.
 
-## Security levels
+## Approval requests
 
-Every chat has a security level. To change it, open the plus menu in the chat and select **Security**.
+Check the proposed action and its destination. For example, before sending an email, check the recipient and the draft.
 
-| Level | Behavior |
-|---|---|
-| **Auto** (default) | Runs most steps without asking, and asks before it sends something |
-| **Standard** | Asks until you allow a step for the chat |
-| **Strict** | Asks before every step |
+- **Allow** approves this step once.
+- **Don't allow** refuses the step.
+- **Always allow in this chat**, when available, covers similar requests in this conversation.
 
-## Actions that need approval
+## Bypass permissions
 
-Even at the default level, the assistant asks before it:
+With **Bypass permissions** on, the assistant can change files and run commands without asking. Leave it off if you want to review those steps. Keep a backup of important files.
 
-- opens a folder that you haven't shared with Autobahn
-- writes or changes a file
-- runs a command on your computer
-- sends an email or changes something in a connected account
-- buys, sends or deletes something in the browser
+For one saved chat, open the plus menu and select **Bypass permissions**. To change the default, go to **Settings** > **Assistant**. Your administrator can restrict this setting.
 
-It can read your connected email and calendar without asking. If you don't approve a request, the action doesn't run.
+The switch alone doesn't approve sending, deleting, publishing, installing or paying. An assistant can misjudge what a button does. Watch it work in the [browser](../browser-use/) or a [desktop app](../computer-use/) if a mistake would be costly.
 
-In a task, you can select **Always allow in this chat** so that it doesn't ask for the same kind of step again. One approval in the browser can also cover the rest of a task.
+## Task permissions
 
-Workflows are different: you approve their steps once, when you turn them on. For details, see [Workflows](../workflows/).
+On a task, **Allowed without asking** lists the actions you can approve for the whole task. For example, **Allow sending in this task** lets the assistant send again without asking. To withdraw that permission, turn off **Send** on the task.
 
-## Safe use
-
-Autobahn recognizes risky actions by known commands and words, so it can miss one. Keep a backup of important folders before you use them in a task.
-
-**Bypass permissions** in **Settings** > **Assistant** lets tasks work with far fewer requests. It is off by default. Leave it off if you want to approve changes to your files.
+For [Workflows](../workflows/), you approve the steps when you turn the workflow on. Later runs can send messages without asking again.
 
 ## Saved permissions
 
-To see what you allowed permanently, go to **Settings** > **Tools** and open **Permissions**. When you remove a permission there, Autobahn asks again the next time.
+To remove a saved permission, go to **Settings** > **Tools**. Under **Permissions**, select **Remove** beside the entry.
 
 ## Activity
 
-The chat shows each step the assistant took.
+Under **Settings** > **Done in my name**, you can review what assistants and workflows sent, deleted, published, installed or paid for. Where available, each entry shows the recipient and who allowed the action. Select an entry to open its chat or task.

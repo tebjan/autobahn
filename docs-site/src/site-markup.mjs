@@ -13,6 +13,27 @@ export const siteMarkup = {
   name: 'site-markup',
   element: [
     {
+      filter: ['img'],
+      visit(image, ctx) {
+        // A single Markdown image keeps its alt text in the plain guides. The website's theme and zoom scripts
+        // both need the matching dark image and a button. Public assets already have their full resolution.
+        const light = image.properties.src;
+        if (!light?.startsWith('/docs/illustrations/') || !light.endsWith('-light.png')) return;
+        const dark = light.replace(/-light\.png$/, '-dark.png');
+        ctx.setProperty(image, 'data-theme-image', '');
+        ctx.setProperty(image, 'data-light', light);
+        ctx.setProperty(image, 'data-dark', dark);
+        ctx.setProperty(image, 'data-light-full', light);
+        ctx.setProperty(image, 'data-dark-full', dark);
+        ctx.wrapNode(image, {
+          type: 'element',
+          tagName: 'button',
+          properties: { type: 'button', className: ['shot'], ariaLabel: `Enlarge image. ${image.properties.alt}` },
+          children: [],
+        });
+      },
+    },
+    {
       filter: ['table'],
       visit(table, ctx) {
         const [head, body] = elements(table);

@@ -81,6 +81,10 @@
   .sl-markdown-content .table td { padding: 0; border: 0; }
 }
 .sl-markdown-content code { border-radius: 4px; }
+/* The shared shot button needs a visible edge where an app window meets the same page colour. */
+.sl-markdown-content .shot { border: 1px solid var(--line); }
+/* Starlight resets margins, including the browser's automatic centering of modal dialogs. */
+#zoom { margin: auto; }
 /* The main site draws its own points and removes every list sign; the docs use the plain ones. */
 .sl-markdown-content ul { list-style: disc; }
 .sl-markdown-content ol { list-style: decimal; }

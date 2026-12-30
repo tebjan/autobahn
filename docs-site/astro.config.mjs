@@ -47,8 +47,10 @@ export default defineConfig({
       sidebar: [
         { label: 'Overview', link: '/' },
         { label: 'What is Autobahn?', link: 'https://autolocal.app/guides/what-is-autobahn/' },
-        { label: 'Using Autobahn', items: ['getting-started', 'chats-and-tasks', 'workflows'] },
-        { label: 'Your control', items: ['privacy', 'permissions', 'uninstall'] },
+        { slug: 'getting-started' },
+        { label: 'Daily work', items: ['chats-and-tasks', 'assistants', 'personal-organization', 'workflows'] },
+        { label: 'Tools', items: ['browser-use', 'computer-use', 'interactive-pages', 'reusable-pages'] },
+        { label: 'Manage Autobahn', items: ['permissions', 'privacy', 'benchmarks', 'support', 'uninstall'] },
       ],
       plugins: [starlightLlmsTxt({ projectName: 'Autobahn' })],
     }),

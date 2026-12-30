@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://autolocal.app/</loc></url>
+  <url><loc>https://autolocal.app/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://autolocal.app/features/</loc></url>
   <url><loc>https://autolocal.app/features/personal-assistant/</loc></url>
   <url><loc>https://autolocal.app/features/getting-work-done/</loc></url>
@@ -11,62 +11,69 @@
   <url><loc>https://autolocal.app/features/create/</loc></url>
   <url><loc>https://autolocal.app/features/across-devices/</loc></url>
   <url><loc>https://autolocal.app/features/private-ai/</loc></url>
-  <url><loc>https://autolocal.app/guides/</loc></url>
-  <url><loc>https://autolocal.app/guides/what-is-autobahn/</loc></url>
-  <url><loc>https://autolocal.app/guides/what-can-local-ai-do/</loc></url>
-  <url><loc>https://autolocal.app/guides/personal-assistant/</loc></url>
-  <url><loc>https://autolocal.app/guides/documents/</loc></url>
-  <url><loc>https://autolocal.app/guides/writing/</loc></url>
-  <url><loc>https://autolocal.app/guides/learning/</loc></url>
-  <url><loc>https://autolocal.app/guides/coding/</loc></url>
-  <url><loc>https://autolocal.app/guides/privacy/</loc></url>
-  <url><loc>https://autolocal.app/guides/cost/</loc></url>
-  <url><loc>https://autolocal.app/guides/quality/</loc></url>
-  <url><loc>https://autolocal.app/guides/context/</loc></url>
-  <url><loc>https://autolocal.app/guides/speed/</loc></url>
-  <url><loc>https://autolocal.app/guides/hardware-fit/</loc></url>
-  <url><loc>https://autolocal.app/guides/setup/</loc></url>
-  <url><loc>https://autolocal.app/compare/</loc></url>
-  <url><loc>https://autolocal.app/compare/local-vs-cloud/</loc></url>
-  <url><loc>https://autolocal.app/compare/workstation-vs-engine/</loc></url>
-  <url><loc>https://autolocal.app/compare/autobahn-vs-basalt/</loc></url>
-  <url><loc>https://autolocal.app/compare/local-ai-engines/</loc></url>
-  <url><loc>https://autolocal.app/compare/autobahn-vs-llama-cpp/</loc></url>
-  <url><loc>https://autolocal.app/compare/autobahn-vs-ollama/</loc></url>
-  <url><loc>https://autolocal.app/compare/autobahn-vs-lm-studio/</loc></url>
-  <url><loc>https://autolocal.app/compare/autobahn-vs-strata/</loc></url>
-  <url><loc>https://autolocal.app/compare/autobahn-vs-unsloth/</loc></url>
-  <url><loc>https://autolocal.app/compare/ollama-vs-lm-studio/</loc></url>
-  <url><loc>https://autolocal.app/compare/ollama-vs-llama-cpp/</loc></url>
-  <url><loc>https://autolocal.app/compare/strata-vs-llama-cpp/</loc></url>
-  <url><loc>https://autolocal.app/compare/basalt-vs-strata/</loc></url>
-  <url><loc>https://autolocal.app/compare/splash-vs-llama-cpp/</loc></url>
+  <url><loc>https://autolocal.app/guides/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/guides/what-is-autobahn/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/what-can-local-ai-do/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/personal-assistant/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/documents/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/writing/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/learning/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/coding/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/privacy/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/cost/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/quality/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/context/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/speed/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/hardware-fit/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/setup/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/compare/local-vs-cloud/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/workstation-vs-engine/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/autobahn-vs-basalt/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/local-ai-engines/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/compare/autobahn-vs-llama-cpp/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/autobahn-vs-ollama/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/autobahn-vs-lm-studio/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/autobahn-vs-strata/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/autobahn-vs-unsloth/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/autobahn-vs-atomic-chat/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/compare/ollama-vs-lm-studio/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/ollama-vs-llama-cpp/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/strata-vs-llama-cpp/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/basalt-vs-strata/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/compare/splash-vs-llama-cpp/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://autolocal.app/blog/</loc></url>
-  <url><loc>https://autolocal.app/blog/phone-ai/</loc></url>
-  <url><loc>https://autolocal.app/blog/introducing-autobahn/</loc></url>
-  <url><loc>https://autolocal.app/blog/continuous-improvement/</loc></url>
-  <url><loc>https://autolocal.app/blog/contribute-benchmarks/</loc></url>
+  <url><loc>https://autolocal.app/blog/phone-ai/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://autolocal.app/blog/introducing-autobahn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://autolocal.app/blog/continuous-improvement/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://autolocal.app/blog/contribute-benchmarks/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://autolocal.app/get/</loc></url>
   <url><loc>https://autolocal.app/benchmarks/start/</loc></url>
   <url><loc>https://autolocal.app/benchmarks/method/</loc></url>
   <url><loc>https://autolocal.app/privacy/</loc></url>
   <url><loc>https://autolocal.app/imprint/</loc></url>
-  <url><loc>https://autolocal.app/guides/which-local-ai-engine/</loc></url>
-  <url><loc>https://autolocal.app/guides/install-with-ai-agent/</loc></url>
-  <url><loc>https://autolocal.app/guides/install-strata-windows/</loc></url>
-  <url><loc>https://autolocal.app/guides/install-strata-linux/</loc></url>
-  <url><loc>https://autolocal.app/guides/install-strata-mac/</loc></url>
-  <url><loc>https://autolocal.app/guides/install-basalt-windows-linux/</loc></url>
-  <url><loc>https://autolocal.app/guides/loyal-6gb-explained/</loc></url>
-  <url><loc>https://autolocal.app/hardware/6gb-vram/</loc></url>
-  <url><loc>https://autolocal.app/hardware/8gb-vram/</loc></url>
-  <url><loc>https://autolocal.app/hardware/12gb-vram/</loc></url>
-  <url><loc>https://autolocal.app/hardware/16gb-vram/</loc></url>
-  <url><loc>https://autolocal.app/hardware/24gb-vram/</loc></url>
-  <url><loc>https://autolocal.app/hardware/rtx-3060/</loc></url>
-  <url><loc>https://autolocal.app/hardware/rtx-4090/</loc></url>
-  <url><loc>https://autolocal.app/hardware/apple-m4/</loc></url>
-  <url><loc>https://autolocal.app/hardware/cpu-only/</loc></url>
+  <url><loc>https://autolocal.app/guides/which-local-ai-engine/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/install-with-ai-agent/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/install-strata-windows/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/install-strata-linux/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/install-strata-mac/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/install-basalt-windows-linux/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/guides/loyal-6gb-explained/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/6gb-vram/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/8gb-vram/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/12gb-vram/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/16gb-vram/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/24gb-vram/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/rtx-3060/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/rtx-4090/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/apple-m4/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/cpu-only/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://autolocal.app/guides/local-llm/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/guides/local-llm-mac/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/guides/local-llm-windows/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/guides/local-llm-linux/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/guides/local-llm-android/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/guides/local-llm-iphone/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://autolocal.app/benchmarks/</loc></url>
   <url><loc>https://autolocal.app/models/</loc></url>
   <url><loc>https://autolocal.app/hardware/</loc></url>
