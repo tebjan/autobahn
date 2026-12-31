@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://autolocal.app/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/features/</loc></url>
   <url><loc>https://autolocal.app/features/personal-assistant/</loc></url>
   <url><loc>https://autolocal.app/features/getting-work-done/</loc></url>
@@ -77,17 +77,17 @@
   <url><loc>https://autolocal.app/benchmarks/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/models/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/hardware/</loc></url>
-  <url><loc>https://autolocal.app/models/inkling-2-mini/</loc></url>
-  <url><loc>https://autolocal.app/models/mistral-5-nano-preview/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://autolocal.app/models/muse-glimmer-1-5-30b/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://autolocal.app/models/qwen3-8-27b/</loc></url>
+  <url><loc>https://autolocal.app/models/inkling-2-mini/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/models/mistral-5-nano-preview/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/models/muse-glimmer-1-5-30b/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/models/qwen3-8-27b/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/models/qwen4-35b-a3b/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://autolocal.app/hardware/rtx-5090-laptop/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://autolocal.app/hardware/rtx-pro-6000-blackwell-server/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://autolocal.app/benchmarks/inkling-2-mini-rtx-pro-6000-blackwell-server/</loc></url>
-  <url><loc>https://autolocal.app/benchmarks/mistral-5-nano-preview-rtx-5090-laptop/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://autolocal.app/benchmarks/muse-glimmer-1-5-30b-rtx-5090-laptop/</loc></url>
-  <url><loc>https://autolocal.app/benchmarks/muse-glimmer-1-5-30b-rtx-pro-6000-blackwell-server/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://autolocal.app/benchmarks/qwen3-8-27b-rtx-5090-laptop/</loc></url>
-  <url><loc>https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-5090-laptop/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/rtx-5090-laptop/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/rtx-pro-6000-blackwell-server/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/benchmarks/inkling-2-mini-rtx-pro-6000-blackwell-server/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/benchmarks/mistral-5-nano-preview-rtx-5090-laptop/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/benchmarks/muse-glimmer-1-5-30b-rtx-5090-laptop/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/benchmarks/muse-glimmer-1-5-30b-rtx-pro-6000-blackwell-server/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/benchmarks/qwen3-8-27b-rtx-5090-laptop/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-5090-laptop/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
