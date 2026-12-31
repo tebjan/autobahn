@@ -10,8 +10,8 @@
 <h3 align="center">Autobahn makes your computer the most productive local AI workstation.</h3>
 
 <p align="center">
-  Get things done on your machine, powered by the fastest AI inference engine on Windows, macOS and Linux.<br>
-  Run local LLMs and connect them to Claude Code, Codex or OpenCode.
+  Run local LLMs on Windows, macOS and Linux.<br>
+  Work with your files, automate routine tasks or connect Claude Code, Codex and OpenCode.
 </p>
 
 <p align="center">
@@ -22,6 +22,7 @@
 
 <p align="center">
   <a href="https://autolocal.app/"><strong>Website</strong></a> &nbsp;·&nbsp;
+  <a href="https://autolocal.app/docs/">Documentation</a> &nbsp;·&nbsp;
   <a href="https://autolocal.app/guides/">Guides</a> &nbsp;·&nbsp;
   <a href="#performance">Benchmarks</a>
 </p>
@@ -31,6 +32,7 @@
   <img src="https://img.shields.io/badge/Windows-4A4A4E?style=flat-square&logo=data:image%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNNjcuMzI4IDY3LjMzMWg2MC42NjlWMTI4SDY3LjMyOHptLTY3LjMyNSAwaDYwLjY2OVYxMjhILjAwM3pNNjcuMzI4IDBoNjAuNjY5djYwLjY2OUg2Ny4zMjh6TS4wMDMgMGg2MC42Njl2NjAuNjY5SC4wMDN6Ii8+PC9zdmc+" alt="Windows">
   <img src="https://img.shields.io/badge/macOS-4A4A4E?style=flat-square&logo=apple&logoColor=white" alt="macOS">
   <img src="https://img.shields.io/badge/Linux-4A4A4E?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Android-4A4A4E?style=flat-square&logo=android&logoColor=white" alt="Android companion">
   <a href="https://github.com/tebjan/autobahn/stargazers"><img src="https://img.shields.io/github/stars/tebjan/autobahn?style=flat-square&color=4A4A4E&labelColor=4A4A4E" alt="GitHub stars"></a>
   <a href="https://github.com/tebjan/autobahn/releases"><img src="https://img.shields.io/github/v/release/tebjan/autobahn?style=flat-square&color=8EDBE8&labelColor=4A4A4E&label=Release" alt="Latest release"></a>
 </p>
@@ -42,29 +44,30 @@
 
 ## Download Autobahn
 
-Download from the [Releases page](https://github.com/tebjan/autobahn/releases).
+Autobahn is in alpha. Choose the installer for your device on the [latest release page](https://github.com/tebjan/autobahn/releases/latest).
 
-| Platform | Download | Notes |
-| --- | --- | --- |
-| Windows (x64) | [Latest `.exe`](https://github.com/tebjan/autobahn/releases/latest) | Alpha |
-| Linux (x64) | [Latest `.AppImage` / `.deb`](https://github.com/tebjan/autobahn/releases/latest) | Alpha |
-| macOS | [Releases page](https://github.com/tebjan/autobahn/releases/latest) | Alpha |
+| Platform and setup | Installer |
+| :--- | :--- |
+| [Windows](https://autolocal.app/guides/local-llm-windows/) (x64) | `.exe` |
+| [macOS 12 or later](https://autolocal.app/guides/local-llm-mac/) on Apple silicon | `.dmg` |
+| [Ubuntu or Debian](https://autolocal.app/guides/local-llm-linux/) (x64) | `.deb` |
+| [Other Linux distributions](https://autolocal.app/guides/local-llm-linux/) (x64) | `.AppImage` |
+| [Android 10 or later](https://autolocal.app/guides/local-llm-android/) with a paired computer | `.apk` |
 
-New here? Read [What is Autobahn?](https://autolocal.app/guides/what-is-autobahn/) to see how the app works and what it does for you.
+On [first launch](https://autolocal.app/docs/getting-started/), Autobahn checks your hardware and suggests a model. Once you accept, it downloads and sets up the model. You can switch models later.
 
-## Easy, helpful and productive
+## What you can do
 
-A complete workstation and local AI provider, tuned for your hardware and ready in minutes. You can [attach documents](https://autolocal.app/docs/chats-and-tasks/), schedule a [weekly review](https://autolocal.app/docs/workflows/) or [connect your phone](https://autolocal.app/docs/getting-started/) to the same model.
-
-## No limits
-
-<img src="assets/autobahn-no-speed-limit-sign.svg" alt="Autobahn sign: end of all speed limits" height="64">
-
-After installation, Autobahn scans your machine, picks the best models it can run and downloads everything optimized for your hardware. And the best thing: it gets faster every week.
+- [Link a folder to a project](https://autolocal.app/docs/chats-and-tasks/) and ask Autobahn to compare two proposals.
+- [Ask your personal assistant](https://autolocal.app/docs/personal-organization/) what you promised a client, check the original chat and set a reminder.
+- [Create a workflow](https://autolocal.app/docs/workflows/) by describing it. “Every Friday, review my project notes and draft a weekly update.”
+- [Transcribe meetings](https://github.com/tebjan/autobahn/releases/tag/v0.1.32) or dictate chat messages locally in English or German.
+- [Pair your Android phone](https://autolocal.app/guides/local-llm-android/) under **Devices** and continue a task while the model runs on your computer.
+- [Connect a coding agent](#connect-a-coding-agent) and ask your local model to review a change.
 
 ## Connect a coding agent
 
-Start a model in Autobahn. Paste this prompt into [Claude Code, Codex or OpenCode](https://autolocal.app/guides/install-with-ai-agent/) to connect it to your local model.
+Start a model in Autobahn, then paste this prompt into [Claude Code, Codex or OpenCode](https://autolocal.app/guides/install-with-ai-agent/).
 
 ```text
 Run "autobahn clients list"
@@ -73,33 +76,31 @@ Run "autobahn clients connect"
 with that name.
 ```
 
-Autobahn saves your previous settings. To restore them, run `autobahn clients disconnect` with the same name.
+To restore your previous settings, run `autobahn clients disconnect` with the same client name.
 
 ## Performance
 
-Best measured on an RTX 5090 Laptop GPU (24 GB, 175 W). Prefill is how fast the model reads your prompt, and decode is how fast it writes the answer, both in tokens per second.
+<img src="assets/autobahn-no-speed-limit-sign.svg" alt="" align="right" height="56">
 
-| Model | Decode | Prefill |
+We tested one request at a time with prompts of about 16K tokens on an **RTX 5090 Laptop GPU** (24 GB, 175 W). Both columns show tokens per second. **Reply** measures how fast the model writes. **Prompt** measures how fast it reads.
+
+| Model | Reply | Prompt |
 | :--- | ---: | ---: |
-| [Qwen4-35B-A3B](https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-5090-laptop/) | 822 | 15,590 |
-| [Qwen3.8 27B](https://autolocal.app/benchmarks/qwen3-8-27b-rtx-5090-laptop/) | 576 | 6,054 |
-| [Mistral 5 Nano Preview](https://autolocal.app/benchmarks/mistral-5-nano-preview-rtx-5090-laptop/) | 237 | 6,714 |
-| [Muse Glimmer 1.5 30B](https://autolocal.app/benchmarks/muse-glimmer-1-5-30b-rtx-5090-laptop/) | 514 | 6,248 |
+| [Qwen4-35B-A3B](https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-5090-laptop/) | 346.7 | 14,736.7 |
+| [Qwen3.8 27B](https://autolocal.app/benchmarks/qwen3-8-27b-rtx-5090-laptop/) | 279.8 | 6,037.4 |
+| [Mistral 5 Nano Preview](https://autolocal.app/benchmarks/mistral-5-nano-preview-rtx-5090-laptop/) | 210.2 | 7,611.0 |
+| [Muse Glimmer 1.5 30B](https://autolocal.app/benchmarks/muse-glimmer-1-5-30b-rtx-5090-laptop/) | 108.3 | 5,776.5 |
 
 [All benchmarks](https://autolocal.app/benchmarks/) · [How we measure](https://autolocal.app/benchmarks/method/)
 
 ### Benchmark your computer
 
-Open **Devices**, select this computer and choose an installed model under **Benchmark**. Select **Start**, then **View** to read the report.
+Open **Devices**, select your computer and choose an installed model under **Benchmark**. Choose **Quick** for one request at a time or **Start** for the full test.
 
-Your result stays on your computer unless you choose **Send**. We publish [reviewed summaries](https://autolocal.app/benchmarks/start/) and keep individual reports private.
+**Quick results stay on your computer.** Previewing a full result with **Share** sends nothing. If you choose **Send** or copy, save or share the image, Autobahn tries to send the result and system details to the team. **Received** confirms delivery. [See what gets shared.](https://autolocal.app/docs/benchmarks/#sharing)
 
-## Continuous optimization
+## Help and feedback
 
-Autobahn started with a week of tuning GPU kernels on a laptop. By the end of that week, eight coding agents were running on it in parallel, generating over 700 tokens per second in total.
+[Contact support](https://autolocal.app/docs/support/) in the app under **Help and messages → Home → Send us a message**, or join [Discord](https://discord.gg/A2TcnRJXmQ).
 
-We’ve been programming GPUs for over two decades and tune every kernel by hand. Our optimization agents work on the engine around the clock. They write new GPU kernels from our research and an optimization concept no one else has. Each new release improves speed, memory and accuracy.
-
-## Alpha testing
-
-Download from the [Releases page](https://github.com/tebjan/autobahn/releases). Report issues on [Discord](https://discord.gg/A2TcnRJXmQ) with your operating system, Autobahn version and the steps that lead to the problem. [Star](https://startrack.vercel.app/star/tebjan/autobahn) and [watch](https://github.com/tebjan/autobahn/subscription) this repository for updates.
+[Documentation](https://autolocal.app/docs/) · [Privacy](https://autolocal.app/docs/privacy/) · [Release notes](https://github.com/tebjan/autobahn/releases) · [Watch on GitHub](https://github.com/tebjan/autobahn/subscription)
