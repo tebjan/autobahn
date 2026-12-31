@@ -83,6 +83,7 @@
   <url><loc>https://autolocal.app/models/qwen3-8-27b/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/models/qwen4-35b-a3b/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/hardware/rtx-5070/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/hardware/rtx-5070-ti/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/hardware/rtx-5090-laptop/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/hardware/rtx-a2000/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/hardware/rtx-pro-6000-blackwell-server/</loc><lastmod>2026-12-31</lastmod></url>
@@ -92,6 +93,7 @@
   <url><loc>https://autolocal.app/benchmarks/muse-glimmer-1-5-30b-rtx-pro-6000-blackwell-server/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/benchmarks/qwen3-8-27b-rtx-5090-laptop/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-5070/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-5070-ti/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-5090-laptop/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-a2000/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
