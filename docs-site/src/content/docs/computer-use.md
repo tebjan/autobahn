@@ -23,6 +23,8 @@ If you see **Waits until you pause**, stop typing and moving the mouse for a mom
 
 If the assistant starts working in the wrong window, select **Stop** beside the program name in the chat. This stops all assistants from using desktop apps. It doesn't undo changes they already made.
 
+![The program name and the Stop button in the chat while the assistant types.](/docs/illustrations/computer-use-app-light.png)
+
 Check the app and correct any mistakes. Select **Continue** to let assistants use programs again.
 
 ![Stop pauses desktop access for all assistants. Continue restores it.](/docs/illustrations/computer-use-light.png)

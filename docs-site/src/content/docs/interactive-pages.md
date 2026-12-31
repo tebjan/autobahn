@@ -17,6 +17,8 @@ While the assistant writes the page, you may see **Code**. When it's ready, sele
 
 ![Ask for a shelf calculator, try a wider shelf and ask for more shelves. Try the updated calculator in the same chat.](/docs/illustrations/interactive-pages-light.png)
 
+![The shelf calculator as a working page in the chat.](/docs/illustrations/interactive-pages-app-light.png)
+
 ## 3D canvas
 
 1. Ask “Show a bookcase on a 3D canvas. Let me drag to turn it and use the mouse wheel to zoom.”
@@ -24,5 +26,7 @@ While the assistant writes the page, you may see **Code**. When it's ready, sele
 3. Ask for a change, such as “Make the bottom shelf twice as tall as the others.”
 
 ![In the bookcase example, drag to see the side or use the mouse wheel to zoom in.](/docs/illustrations/three-dimensional-view-light.png)
+
+![The bookcase on a 3D canvas in the chat.](/docs/illustrations/three-dimensional-view-app-light.png)
 
 To keep a page open while you work or compare changes, see [Reusable pages](../reusable-pages/).

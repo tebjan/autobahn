@@ -22,6 +22,8 @@ Looking at an earlier version leaves the newer one intact. To keep both designs,
 
 ![Later version shows the calculator for several shelves. Earlier version returns to the one-shelf calculator.](/docs/illustrations/reusable-pages-light.png)
 
+![The calculator open beside the chat, showing version 2 of 2.](/docs/illustrations/reusable-pages-app-light.png)
+
 ## Open again
 
 Return to the same conversation and use **Open beside** again. The saved version contains the page the assistant made. Values you enter in a form can reset when the page reopens.
