@@ -66,6 +66,7 @@ Autobahn is a complete, privacy-focused local AI infrastructure that runs on you
 ## Measurements
 
 - [Benchmarks](https://autolocal.app/benchmarks/): speed and math accuracy by model and graphics card
+- [Published results](https://autolocal.app/benchmarks/published/): speeds published for other engines, each with its source
 - [Method](https://autolocal.app/benchmarks/method/)
 - [Models](https://autolocal.app/models/)
 - [Hardware](https://autolocal.app/hardware/)
