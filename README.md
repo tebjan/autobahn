@@ -10,7 +10,7 @@
 <h3 align="center">Autobahn makes your computer the most productive local AI workstation.</h3>
 
 <p align="center">
-  Run local LLMs on Windows, macOS and Linux.<br>
+  Run local LLMs with the fastest AI inference engine on Windows, macOS and Linux.<br>
   Work with your files, automate routine tasks or connect Claude Code, Codex and OpenCode.
 </p>
 
@@ -56,12 +56,14 @@ Autobahn is in alpha. Choose the installer for your device on the [latest releas
 
 On [first launch](https://autolocal.app/docs/getting-started/), Autobahn checks your hardware and suggests a model. Once you accept, it downloads and sets up the model. You can switch models later.
 
+Autobahn gets faster every week. It checks for updates automatically and installs new app and engine versions with one click.
+
 ## What you can do
 
 - [Link a folder to a project](https://autolocal.app/docs/chats-and-tasks/) and ask Autobahn to compare two proposals.
 - [Ask your personal assistant](https://autolocal.app/docs/personal-organization/) what you promised a client, check the original chat and set a reminder.
 - [Create a workflow](https://autolocal.app/docs/workflows/) by describing it. “Every Friday, review my project notes and draft a weekly update.”
-- [Transcribe meetings](https://github.com/tebjan/autobahn/releases/tag/v0.1.32) or dictate chat messages locally in English or German.
+- Transcribe meetings or dictate chat messages locally in English or German.
 - [Pair your Android phone](https://autolocal.app/guides/local-llm-android/) under **Devices** and continue a task while the model runs on your computer.
 - [Connect a coding agent](#connect-a-coding-agent) and ask your local model to review a change.
 
@@ -82,22 +84,37 @@ To restore your previous settings, run `autobahn clients disconnect` with the sa
 
 <img src="assets/autobahn-no-speed-limit-sign.svg" alt="" align="right" height="56">
 
-We tested one request at a time with prompts of about 16K tokens on an **RTX 5090 Laptop GPU** (24 GB, 175 W). Both columns show tokens per second. **Reply** measures how fast the model writes. **Prompt** measures how fast it reads.
+Measured on an **RTX 5090 Laptop GPU** (24 GB VRAM, 175 W). **Prefill** is prompt processing, **decode** is token generation, both in tokens per second (tok/s).
 
-| Model | Reply | Prompt |
+### Single request
+
+16K-token prompts.
+
+| Model | Decode tok/s | Prefill tok/s |
 | :--- | ---: | ---: |
-| [Qwen4-35B-A3B](https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-5090-laptop/) | 346.7 | 14,736.7 |
-| [Qwen3.8 27B](https://autolocal.app/benchmarks/qwen3-8-27b-rtx-5090-laptop/) | 279.8 | 6,037.4 |
-| [Mistral 5 Nano Preview](https://autolocal.app/benchmarks/mistral-5-nano-preview-rtx-5090-laptop/) | 210.2 | 7,611.0 |
-| [Muse Glimmer 1.5 30B](https://autolocal.app/benchmarks/muse-glimmer-1-5-30b-rtx-5090-laptop/) | 108.3 | 5,776.5 |
+| [Qwen4-35B-A3B](https://autolocal.app/benchmarks/qwen4-35b-a3b-rtx-5090-laptop/) | 347 | 14,737 |
+| [Qwen3.8 27B](https://autolocal.app/benchmarks/qwen3-8-27b-rtx-5090-laptop/) | 280 | 6,037 |
+| [Mistral 5 Nano Preview](https://autolocal.app/benchmarks/mistral-5-nano-preview-rtx-5090-laptop/) | 210 | 7,611 |
+| [Muse Glimmer 1.5 30B](https://autolocal.app/benchmarks/muse-glimmer-1-5-30b-rtx-5090-laptop/) | 108 | 5,777 |
+
+### 8 concurrent requests
+
+Aggregate decode throughput across all requests.
+
+| Model | Prompt tokens | Decode tok/s |
+| :--- | ---: | ---: |
+| Qwen4-35B-A3B | 512 | 1,663 |
+| Qwen3.8 27B | 512 | 750 |
+| Mistral 5 Nano Preview | 16K | 442 |
+| Muse Glimmer 1.5 30B | 512 | 486 |
 
 [All benchmarks](https://autolocal.app/benchmarks/) · [How we measure](https://autolocal.app/benchmarks/method/)
 
 ### Benchmark your computer
 
-Open **Devices**, select your computer and choose an installed model under **Benchmark**. Choose **Quick** for one request at a time or **Start** for the full test.
+Open **Devices**, select your computer and choose an installed model under **Benchmark**. Choose **Quick** for a single-request test or **Start** for the full test.
 
-**Quick results stay on your computer.** Previewing a full result with **Share** sends nothing. If you choose **Send** or copy, save or share the image, Autobahn tries to send the result and system details to the team. **Received** confirms delivery. [See what gets shared.](https://autolocal.app/docs/benchmarks/#sharing)
+**Quick results stay on your computer.** After the full test, select **Contribute** to add your result to the community benchmarks and help others find the right model for their hardware. [See what gets shared.](https://autolocal.app/docs/benchmarks/#sharing)
 
 ## Help and feedback
 
