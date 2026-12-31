@@ -1,6 +1,6 @@
 ---
 title: Browser use
-description: Work with the assistant in a browser, sign in yourself or lend the assistant an open tab.
+description: Work with the assistant in a browser, sign in yourself or allow the assistant in an open tab.
 ---
 
 The assistant can compare train tickets or fill in a form in a browser beside your chat. You can also give it access to an open tab.
@@ -28,12 +28,12 @@ The assistant can keep working when you close the Autobahn window. **Stop** ends
 
 ## Browser extension
 
-If the Autobahn extension is already connected, you can lend a tab from your browser. The assistant can use your sign-ins and open more tabs. It keeps access to the tab when you visit another site in it.
+With the Autobahn extension, you can allow the assistant in a tab of your own browser. It can use your sign-ins and open more tabs. It keeps access to the tab when you visit another site in it.
 
-1. On the tab you want to lend, select **Lend this tab to Autobahn** in the browser toolbar.
-2. In the chat, ask “Read the return policy in the tab I lent you. Can I return an opened box?”
-3. In the toolbar, select **Take this tab back**. Check any other tabs you lent or the assistant opened.
+1. Open the page and select the Autobahn button in the browser toolbar. Its label is **Allow Autobahn in this tab**.
+2. In the chat, ask “Read the return policy in my open tab. Can I return an opened box?”
+3. To end access, select the button again. Its label is now **Stop Autobahn in this tab**. Check any other tabs you allowed or the assistant opened.
 
-In Firefox, Autobahn can read long pages in sections, even in tabs without a title. If you take the tab back and lend it again, Autobahn can't resume where it left off.
+In Firefox, Autobahn can read long pages in sections, even in tabs without a title. If you stop Autobahn in the tab and allow it again, it can't resume where it left off.
 
 For approval before a purchase, see [Permissions](../permissions/).

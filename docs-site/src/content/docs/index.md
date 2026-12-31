@@ -24,7 +24,7 @@ For installation and your first request, see [Getting started](./getting-started
 
 ## Tools
 
-- [Browser use](./browser-use/) lets the assistant fill in a form or work in a tab you lend it.
+- [Browser use](./browser-use/) lets the assistant fill in a form or work in a tab you allow.
 - [Computer use](./computer-use/) lets the assistant work in your desktop apps.
 - [Interactive pages](./interactive-pages/) put calculators, charts and 3D scenes in your chat.
 - [Reusable pages](./reusable-pages/) let you compare versions and return to a page later.
